@@ -1,0 +1,4 @@
+[options]
+admin_passwd = REPLACE_WITH_ANOTHER_LONG_RANDOM_PASSWORD
+addons_path = /mnt/extra-addons
+list_db = True
