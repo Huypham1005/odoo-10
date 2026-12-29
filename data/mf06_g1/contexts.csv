@@ -1,0 +1,501 @@
+context_id,created_at,source_group,user_id,project_id,note_text,is_no_match,is_cold_start
+CTX-0001,2026-01-05 09:03:00,SG-001,U05,PRJ-04,"Hoàn thành bước kiểm thử biên cho phần xử lý lỗi bàn giao trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0001]",0,0
+CTX-0002,2026-01-05 11:39:00,SG-001,U04,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục đồng bộ dữ liệu thử nghiệm hạng mục log timer (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0002]",0,0
+CTX-0003,2026-01-05 14:58:00,SG-001,U09,PRJ-03,"Đang tập trung rà soát phân quyền đối với thông báo quản lý thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0003]",0,0
+CTX-0004,2026-01-05 18:01:00,SG-001,U03,PRJ-06,Kiểm tra lại đầu mục thang chấm mô tả của AI Description Generator (MF07): đã thực hiện thiết kế kỹ thuật và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0004],0,0
+CTX-0005,2026-01-05 20:58:00,SG-001,U03,PRJ-01,"Buổi sáng làm triển khai code cho chức năng model analytic.line trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0005]",0,0
+CTX-0006,2026-01-07 08:33:00,SG-002,U10,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới cảnh báo quên dừng để kịp mốc bàn giao. [ref:CTX-0006],0,0
+CTX-0007,2026-01-07 12:08:00,SG-002,U06,PRJ-04,"Hoàn thành bước rà soát phân quyền cho phần bán dịch vụ theo giờ trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0007]",0,0
+CTX-0008,2026-01-07 15:12:00,SG-002,U13,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm thử đa tab và đồng thời hạng mục ma trận phân quyền (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0008]",0,0
+CTX-0009,2026-01-07 17:53:00,SG-002,U03,PRJ-04,"Đang tập trung tái cấu trúc hàm xử lý đối với xuất hóa đơn thử thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0009]",0,0
+CTX-0010,2026-01-07 21:14:00,SG-002,U06,PRJ-05,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #1).,1,0
+CTX-0011,2026-01-09 09:03:00,SG-003,U08,PRJ-01,"Buổi sáng làm đóng gói bàn giao cho chức năng model analytic.line trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0011]",0,0
+CTX-0012,2026-01-09 11:50:00,SG-003,U11,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần rà soát phân quyền liên quan tới duyệt đồng thời để kịp mốc bàn giao. [ref:CTX-0012],0,0
+CTX-0013,2026-01-09 14:41:00,SG-003,U03,PRJ-07,"Hoàn thành bước cập nhật tài liệu cho phần ngăn ghi đè phiên bản trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0013]",0,0
+CTX-0014,2026-01-09 17:37:00,SG-003,U13,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục sửa lỗi phát sinh hạng mục gửi duyệt theo kỳ (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0014]",0,0
+CTX-0015,2026-01-09 21:10:00,SG-003,U12,PRJ-03,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với tạo kỳ bảng giờ thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0015]",0,0
+CTX-0016,2026-01-11 08:30:00,SG-004,U13,PRJ-02,Kiểm tra lại đầu mục khóa chống trùng timer của Timer & Tracking Module: đã thực hiện kiểm tra log vận hành và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0016],0,0
+CTX-0017,2026-01-11 11:51:00,SG-004,U14,PRJ-04,"Buổi sáng làm đồng bộ dữ liệu thử nghiệm cho chức năng giữ nguyên hóa đơn gốc trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0017]",0,0
+CTX-0018,2026-01-11 15:04:00,SG-004,U12,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần kiểm thử biên liên quan tới giữ nguyên hóa đơn gốc để kịp mốc bàn giao. [ref:CTX-0018],0,0
+CTX-0019,2026-01-11 18:13:00,SG-004,U02,PRJ-04,"Hoàn thành bước kiểm thử biên cho phần chống bàn giao trùng trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0019]",0,0
+CTX-0020,2026-01-11 20:47:00,SG-004,U06,PRJ-01,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #2).,1,0
+CTX-0021,2026-01-13 08:49:00,SG-005,U05,PRJ-04,"Đang tập trung sửa lỗi phát sinh đối với chống bàn giao trùng thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0021]",0,0
+CTX-0022,2026-01-13 11:49:00,SG-005,U13,PRJ-03,Kiểm tra lại đầu mục bản chụp khi nộp của Approval Workflow: đã thực hiện triển khai code và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0022],0,0
+CTX-0023,2026-01-13 15:02:00,SG-005,U15,PRJ-01,"Buổi sáng làm rà soát phân quyền cho chức năng khóa kỳ trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0023]",0,0
+CTX-0024,2026-01-13 17:50:00,SG-005,U04,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần kiểm tra log vận hành liên quan tới mất kết nối mạng để kịp mốc bàn giao. [ref:CTX-0024],0,0
+CTX-0025,2026-01-13 21:15:00,SG-005,U01,PRJ-06,"Hoàn thành bước chuẩn bị kịch bản demo cho phần baseline tóm tắt trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0025]",0,0
+CTX-0026,2026-01-15 08:59:00,SG-006,U03,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục tích hợp giao diện hạng mục cài đặt add-on (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0026]",0,0
+CTX-0027,2026-01-15 11:43:00,SG-006,U08,PRJ-04,"Đang tập trung xác minh tương thích odoo 19 đối với chống bàn giao trùng thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0027]",0,0
+CTX-0028,2026-01-15 14:47:00,SG-006,U13,PRJ-02,Kiểm tra lại đầu mục đồng bộ state reload của Timer & Tracking Module: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0028],0,0
+CTX-0029,2026-01-15 17:52:00,SG-006,U08,PRJ-06,"Buổi sáng làm tối ưu hiệu năng cho chức năng cảnh báo mâu thuẫn nguồn trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0029]",0,0
+CTX-0030,2026-01-15 20:49:00,SG-006,U15,PRJ-10,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #3).",1,0
+CTX-0031,2026-01-17 08:54:00,SG-007,U02,PRJ-01,"Hoàn thành bước xử lý ca ngoại lệ cho phần tài khoản demo trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0031]",0,0
+CTX-0032,2026-01-17 12:14:00,SG-007,U13,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm tra log vận hành hạng mục baseline BM25 (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0032]",0,0
+CTX-0033,2026-01-17 14:35:00,SG-007,U08,PRJ-05,"Đang tập trung kiểm tra log vận hành đối với đánh giá NDCG@5 và Recall@5 thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0033]",0,0
+CTX-0034,2026-01-17 18:11:00,SG-007,U12,PRJ-05,Kiểm tra lại đầu mục đánh giá NDCG@5 và Recall@5 của AI Task Suggestion (MF06): đã thực hiện kiểm tra log vận hành và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0034],0,0
+CTX-0035,2026-01-17 21:12:00,SG-007,U14,PRJ-04,"Buổi sáng làm tái cấu trúc hàm xử lý cho chức năng yêu cầu điều chỉnh giờ trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0035]",0,0
+CTX-0036,2026-01-19 08:40:00,SG-008,U06,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới khóa chỉnh sửa kỳ để kịp mốc bàn giao. [ref:CTX-0036],0,0
+CTX-0037,2026-01-19 11:36:00,SG-008,U03,PRJ-04,"Hoàn thành bước review pr cho phần yêu cầu điều chỉnh giờ trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0037]",0,0
+CTX-0038,2026-01-19 14:45:00,SG-008,U11,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục triển khai code hạng mục cảnh báo mâu thuẫn nguồn (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0038]",0,0
+CTX-0039,2026-01-19 17:57:00,SG-008,U07,PRJ-06,"Đang tập trung thiết kế kỹ thuật đối với đánh giá G2 MF07 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0039]",0,0
+CTX-0040,2026-01-19 21:06:00,SG-008,U02,PRJ-08,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #4).,1,0
+CTX-0041,2026-01-21 08:55:00,SG-009,U04,PRJ-01,"Buổi sáng làm triển khai code cho chức năng XML view trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0041]",0,0
+CTX-0042,2026-01-21 12:12:00,SG-009,U03,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần tối ưu hiệu năng liên quan tới migration DB để kịp mốc bàn giao. [ref:CTX-0042],0,0
+CTX-0043,2026-01-21 14:39:00,SG-009,U05,PRJ-07,"Hoàn thành bước kiểm tra log vận hành cho phần chống job mồ côi trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0043]",0,0
+CTX-0044,2026-01-21 18:13:00,SG-009,U08,PRJ-04,"Trao đổi nhanh với nhóm rồi tiếp tục cập nhật tài liệu hạng mục chống bàn giao trùng (Billing & Invoicing), xử lý xong các điểm vướng chính. [ref:CTX-0044]",0,0
+CTX-0045,2026-01-21 20:30:00,SG-009,U15,PRJ-07,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với ngăn ghi đè phiên bản thuộc Security & Multi-Company, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0045]",0,0
+CTX-0046,2026-01-23 09:05:00,SG-010,U08,PRJ-04,Kiểm tra lại đầu mục đơn giá lịch sử của Billing & Invoicing: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0046],0,0
+CTX-0047,2026-01-23 11:50:00,SG-010,U15,PRJ-04,"Buổi sáng làm viết unit test cho chức năng xử lý lỗi bàn giao trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0047]",0,0
+CTX-0048,2026-01-23 15:05:00,SG-010,U06,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần review pr liên quan tới xử lý lỗi bàn giao để kịp mốc bàn giao. [ref:CTX-0048],0,0
+CTX-0049,2026-01-23 17:34:00,SG-010,U01,PRJ-07,"Hoàn thành bước review pr cho phần rollback giao dịch trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0049]",0,0
+CTX-0050,2026-01-23 20:56:00,SG-010,U15,PRJ-08,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #5).,1,0
+CTX-0051,2026-01-25 08:58:00,SG-011,U06,PRJ-04,"Đang tập trung review pr đối với xử lý lỗi bàn giao thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0051]",0,0
+CTX-0052,2026-01-25 11:45:00,SG-011,U05,PRJ-06,Kiểm tra lại đầu mục thang chấm mô tả của AI Description Generator (MF07): đã thực hiện review pr và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0052],0,0
+CTX-0053,2026-01-25 14:53:00,SG-011,U14,PRJ-02,"Buổi sáng làm rà soát phân quyền cho chức năng khóa chống trùng timer trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0053]",0,0
+CTX-0054,2026-01-25 17:47:00,SG-011,U03,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần đồng bộ dữ liệu thử nghiệm liên quan tới đánh giá NDCG@5 và Recall@5 để kịp mốc bàn giao. [ref:CTX-0054],0,0
+CTX-0055,2026-01-25 20:34:00,SG-011,U07,PRJ-07,"Hoàn thành bước xác minh tương thích odoo 19 cho phần bảo mật export dữ liệu trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0055]",0,0
+CTX-0056,2026-01-27 09:00:00,SG-012,U06,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục chốt tiêu chí nghiệm thu hạng mục đánh giá G2 MF07 (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0056]",0,0
+CTX-0057,2026-01-27 11:49:00,SG-012,U12,PRJ-06,"Đang tập trung tích hợp giao diện đối với gắn mô tả vào form Odoo thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0057]",0,0
+CTX-0058,2026-01-27 15:09:00,SG-012,U06,PRJ-01,Kiểm tra lại đầu mục khóa kỳ của ERP Timesheet Core: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0058],0,0
+CTX-0059,2026-01-27 17:38:00,SG-012,U06,PRJ-07,"Buổi sáng làm thiết kế kỹ thuật cho chức năng kiểm tra RPC trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0059]",0,0
+CTX-0060,2026-01-27 20:39:00,SG-012,U06,PRJ-08,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #6).",1,0
+CTX-0061,2026-01-29 08:51:00,SG-013,U10,PRJ-01,"Hoàn thành bước đồng bộ dữ liệu thử nghiệm cho phần model analytic.line trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0061]",0,0
+CTX-0062,2026-01-29 12:12:00,SG-013,U11,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục thiết kế kỹ thuật hạng mục baseline BM25 (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0062]",0,0
+CTX-0063,2026-01-29 14:37:00,SG-013,U05,PRJ-01,"Đang tập trung review pr đối với tài khoản demo thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0063]",0,0
+CTX-0064,2026-01-29 17:54:00,SG-013,U15,PRJ-07,Kiểm tra lại đầu mục cơ chế chạy nền AI của Security & Multi-Company: đã thực hiện đóng gói bàn giao và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0064],0,0
+CTX-0065,2026-01-29 20:58:00,SG-013,U08,PRJ-04,"Buổi sáng làm triển khai code cho chức năng xử lý lỗi bàn giao trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0065]",0,0
+CTX-0066,2026-01-31 09:09:00,SG-014,U10,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần chốt tiêu chí nghiệm thu liên quan tới rollback giao dịch để kịp mốc bàn giao. [ref:CTX-0066],0,0
+CTX-0067,2026-01-31 12:13:00,SG-014,U09,PRJ-03,"Hoàn thành bước chốt tiêu chí nghiệm thu cho phần từ chối và ghi lý do trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0067]",0,0
+CTX-0068,2026-01-31 14:30:00,SG-014,U04,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục đóng gói bàn giao hạng mục migration DB (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0068]",0,0
+CTX-0069,2026-01-31 17:46:00,SG-014,U02,PRJ-02,"Đang tập trung chốt tiêu chí nghiệm thu đối với liên kết dòng giờ thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0069]",0,0
+CTX-0070,2026-01-31 21:10:00,SG-014,U12,PRJ-02,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #7).,1,0
+CTX-0071,2026-02-02 08:41:00,SG-015,U02,PRJ-02,"Buổi sáng làm review pr cho chức năng khóa chống trùng timer trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0071]",0,0
+CTX-0072,2026-02-02 11:57:00,SG-015,U11,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần review pr liên quan tới thu hồi quyền tức thời để kịp mốc bàn giao. [ref:CTX-0072],0,0
+CTX-0073,2026-02-02 14:51:00,SG-015,U07,PRJ-01,"Hoàn thành bước viết unit test cho phần migration DB trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0073]",0,0
+CTX-0074,2026-02-02 17:41:00,SG-015,U11,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục thiết kế kỹ thuật hạng mục rollback giao dịch (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0074]",0,0
+CTX-0075,2026-02-02 20:58:00,SG-015,U02,PRJ-03,"Đang tập trung xử lý ca ngoại lệ đối với duyệt đồng thời thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0075]",0,0
+CTX-0076,2026-02-04 08:39:00,SG-016,U02,PRJ-07,Kiểm tra lại đầu mục rollback giao dịch của Security & Multi-Company: đã thực hiện xác minh tương thích odoo 19 và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0076],0,0
+CTX-0077,2026-02-04 11:30:00,SG-016,U14,PRJ-06,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng kiểm tra thông tin có nguồn trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0077]",0,0
+CTX-0078,2026-02-04 15:04:00,SG-016,U01,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần triển khai code liên quan tới phân quyền duyệt theo dự án để kịp mốc bàn giao. [ref:CTX-0078],0,0
+CTX-0079,2026-02-04 17:51:00,SG-016,U06,PRJ-07,"Hoàn thành bước tái cấu trúc hàm xử lý cho phần cơ chế chạy nền AI trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0079]",0,0
+CTX-0080,2026-02-04 20:59:00,SG-016,U11,PRJ-05,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #8).,1,0
+CTX-0081,2026-02-06 08:36:00,SG-017,U07,PRJ-07,"Đang tập trung rà soát phân quyền đối với bảo mật export dữ liệu thuộc Security & Multi-Company, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0081]",0,0
+CTX-0082,2026-02-06 11:31:00,SG-017,U03,PRJ-07,Kiểm tra lại đầu mục ma trận phân quyền của Security & Multi-Company: đã thực hiện tích hợp giao diện và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0082],0,0
+CTX-0083,2026-02-06 14:58:00,SG-017,U04,PRJ-01,"Buổi sáng làm kiểm tra log vận hành cho chức năng validate chồng lấn trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0083]",0,0
+CTX-0084,2026-02-06 18:11:00,SG-017,U15,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần kiểm thử biên liên quan tới thu hồi quyền tức thời để kịp mốc bàn giao. [ref:CTX-0084],0,0
+CTX-0085,2026-02-06 20:39:00,SG-017,U02,PRJ-06,"Hoàn thành bước thiết kế kỹ thuật cho phần thu thập dữ liệu MF07 trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0085]",0,0
+CTX-0086,2026-02-08 09:10:00,SG-018,U14,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục triển khai code hạng mục tài khoản demo (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0086]",0,0
+CTX-0087,2026-02-08 11:36:00,SG-018,U15,PRJ-02,"Đang tập trung kiểm tra log vận hành đối với khóa chống trùng timer thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0087]",0,0
+CTX-0088,2026-02-08 15:13:00,SG-018,U11,PRJ-05,Kiểm tra lại đầu mục gán nhãn xếp hạng của AI Task Suggestion (MF06): đã thực hiện viết unit test và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0088],0,0
+CTX-0089,2026-02-08 17:32:00,SG-018,U03,PRJ-07,"Buổi sáng làm tích hợp giao diện cho chức năng ma trận phân quyền trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0089]",0,0
+CTX-0090,2026-02-08 20:53:00,SG-018,U03,PRJ-09,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #9).",1,0
+CTX-0091,2026-02-10 08:54:00,SG-019,U02,PRJ-02,"Hoàn thành bước viết unit test cho phần log timer trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0091]",0,0
+CTX-0092,2026-02-10 11:56:00,SG-019,U10,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục tích hợp giao diện hạng mục gắn Top 3 vào form nháp (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0092]",0,0
+CTX-0093,2026-02-10 15:09:00,SG-019,U07,PRJ-01,"Đang tập trung xác minh tương thích odoo 19 đối với quy tắc làm tròn thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0093]",0,0
+CTX-0094,2026-02-10 17:56:00,SG-019,U03,PRJ-01,Kiểm tra lại đầu mục form nhập giờ của ERP Timesheet Core: đã thực hiện chuẩn bị kịch bản demo và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0094],0,0
+CTX-0095,2026-02-10 20:44:00,SG-019,U07,PRJ-05,"Buổi sáng làm xử lý ca ngoại lệ cho chức năng đánh giá NDCG@5 và Recall@5 trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0095]",0,0
+CTX-0096,2026-02-12 09:01:00,SG-020,U03,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần thiết kế kỹ thuật liên quan tới cảnh báo quên dừng để kịp mốc bàn giao. [ref:CTX-0096],0,0
+CTX-0097,2026-02-12 12:09:00,SG-020,U02,PRJ-05,"Hoàn thành bước cập nhật tài liệu cho phần huấn luyện mô hình ranking trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0097]",0,0
+CTX-0098,2026-02-12 15:02:00,SG-020,U02,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục xác minh tương thích odoo 19 hạng mục khóa chống trùng timer (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0098]",0,0
+CTX-0099,2026-02-12 18:13:00,SG-020,U05,PRJ-04,"Đang tập trung review pr đối với yêu cầu điều chỉnh giờ thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0099]",0,0
+CTX-0100,2026-02-12 20:42:00,SG-020,U15,PRJ-07,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #10).,1,0
+CTX-0101,2026-02-14 08:59:00,SG-021,U09,PRJ-02,"Buổi sáng làm sửa lỗi phát sinh cho chức năng cảnh báo quên dừng trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0101]",0,0
+CTX-0102,2026-02-14 11:51:00,SG-021,U05,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần khảo sát yêu cầu liên quan tới timer qua nửa đêm để kịp mốc bàn giao. [ref:CTX-0102],0,0
+CTX-0103,2026-02-14 14:56:00,SG-021,U11,PRJ-02,"Hoàn thành bước xử lý ca ngoại lệ cho phần widget đếm giờ trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0103]",0,0
+CTX-0104,2026-02-14 18:06:00,SG-021,U08,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục đồng bộ dữ liệu thử nghiệm hạng mục cảnh báo mâu thuẫn nguồn (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0104]",0,0
+CTX-0105,2026-02-14 20:59:00,SG-021,U02,PRJ-03,"Đang tập trung rà soát phân quyền đối với khóa chỉnh sửa kỳ thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0105]",0,0
+CTX-0106,2026-02-16 09:07:00,SG-022,U10,PRJ-02,Kiểm tra lại đầu mục đồng bộ state reload của Timer & Tracking Module: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0106],0,0
+CTX-0107,2026-02-16 11:55:00,SG-022,U08,PRJ-05,"Buổi sáng làm thiết kế kỹ thuật cho chức năng xử lý ca no-match trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0107]",0,0
+CTX-0108,2026-02-16 14:56:00,SG-022,U07,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần kiểm thử biên liên quan tới bản chụp khi nộp để kịp mốc bàn giao. [ref:CTX-0108],0,0
+CTX-0109,2026-02-16 17:40:00,SG-022,U04,PRJ-05,"Hoàn thành bước khảo sát yêu cầu cho phần đánh giá NDCG@5 và Recall@5 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0109]",0,0
+CTX-0110,2026-02-16 20:53:00,SG-022,U12,PRJ-08,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #11).,1,0
+CTX-0111,2026-02-18 08:57:00,SG-023,U04,PRJ-03,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với lịch sử trạng thái thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0111]",0,0
+CTX-0112,2026-02-18 11:53:00,SG-023,U04,PRJ-01,Kiểm tra lại đầu mục tài khoản demo của ERP Timesheet Core: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0112],0,0
+CTX-0113,2026-02-18 15:05:00,SG-023,U03,PRJ-01,"Buổi sáng làm xác minh tương thích odoo 19 cho chức năng migration DB trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0113]",0,0
+CTX-0114,2026-02-18 18:07:00,SG-023,U05,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần chuẩn bị kịch bản demo liên quan tới gửi duyệt theo kỳ để kịp mốc bàn giao. [ref:CTX-0114],0,0
+CTX-0115,2026-02-18 20:53:00,SG-023,U09,PRJ-04,"Hoàn thành bước review pr cho phần đối soát sau xuất hóa đơn trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0115]",0,0
+CTX-0116,2026-02-20 09:04:00,SG-024,U09,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm thử đa tab và đồng thời hạng mục thông báo quản lý (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0116]",0,0
+CTX-0117,2026-02-20 11:35:00,SG-024,U12,PRJ-01,"Đang tập trung sửa lỗi phát sinh đối với model analytic.line thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0117]",0,0
+CTX-0118,2026-02-20 15:01:00,SG-024,U09,PRJ-02,Kiểm tra lại đầu mục đồng bộ state reload của Timer & Tracking Module: đã thực hiện cập nhật tài liệu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0118],0,0
+CTX-0119,2026-02-20 17:52:00,SG-024,U15,PRJ-05,"Buổi sáng làm khảo sát yêu cầu cho chức năng chia split theo thời gian trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0119]",0,0
+CTX-0120,2026-02-20 20:44:00,SG-024,U11,PRJ-09,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #12).",1,0
+CTX-0121,2026-02-22 09:12:00,SG-025,U15,PRJ-06,"Hoàn thành bước tối ưu hiệu năng cho phần fine-tune sinh mô tả trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0121]",0,0
+CTX-0122,2026-02-22 12:00:00,SG-025,U07,PRJ-04,"Trao đổi nhanh với nhóm rồi tiếp tục thiết kế kỹ thuật hạng mục xuất hóa đơn thử (Billing & Invoicing), xử lý xong các điểm vướng chính. [ref:CTX-0122]",0,0
+CTX-0123,2026-02-22 14:40:00,SG-025,U10,PRJ-06,"Đang tập trung tái cấu trúc hàm xử lý đối với fine-tune sinh mô tả thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0123]",0,0
+CTX-0124,2026-02-22 17:32:00,SG-025,U03,PRJ-04,Kiểm tra lại đầu mục chống bàn giao trùng của Billing & Invoicing: đã thực hiện cập nhật tài liệu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0124],0,0
+CTX-0125,2026-02-22 20:50:00,SG-025,U06,PRJ-04,"Buổi sáng làm sửa lỗi phát sinh cho chức năng đối soát sau xuất hóa đơn trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0125]",0,0
+CTX-0126,2026-02-24 09:01:00,SG-026,U05,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần xác minh tương thích odoo 19 liên quan tới mất kết nối mạng để kịp mốc bàn giao. [ref:CTX-0126],0,0
+CTX-0127,2026-02-24 11:48:00,SG-026,U09,PRJ-05,"Hoàn thành bước xử lý ca ngoại lệ cho phần gắn Top 3 vào form nháp trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0127]",0,0
+CTX-0128,2026-02-24 15:14:00,SG-026,U12,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục xử lý ca ngoại lệ hạng mục khóa chống trùng timer (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0128]",0,0
+CTX-0129,2026-02-24 17:44:00,SG-026,U13,PRJ-05,"Đang tập trung kiểm tra log vận hành đối với baseline BM25 thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0129]",0,0
+CTX-0130,2026-02-24 20:47:00,SG-026,U01,PRJ-04,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #13).,1,0
+CTX-0131,2026-02-26 08:50:00,SG-027,U03,PRJ-07,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng kiểm tra hai công ty trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0131]",0,0
+CTX-0132,2026-02-26 11:53:00,SG-027,U12,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần sửa lỗi phát sinh liên quan tới validate chồng lấn để kịp mốc bàn giao. [ref:CTX-0132],0,0
+CTX-0133,2026-02-26 14:56:00,SG-027,U10,PRJ-05,"Hoàn thành bước kiểm thử biên cho phần baseline BM25 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0133]",0,0
+CTX-0134,2026-02-26 18:08:00,SG-027,U08,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục tái cấu trúc hàm xử lý hạng mục model analytic.line (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0134]",0,0
+CTX-0135,2026-02-26 20:54:00,SG-027,U03,PRJ-01,"Đang tập trung thiết kế kỹ thuật đối với API nhập tay thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0135]",0,0
+CTX-0136,2026-02-28 08:38:00,SG-028,U03,PRJ-03,Kiểm tra lại đầu mục tạo kỳ bảng giờ của Approval Workflow: đã thực hiện cập nhật tài liệu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0136],0,0
+CTX-0137,2026-02-28 12:07:00,SG-028,U10,PRJ-04,"Buổi sáng làm triển khai code cho chức năng lọc giờ đã duyệt trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0137]",0,0
+CTX-0138,2026-02-28 14:49:00,SG-028,U13,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần rà soát phân quyền liên quan tới bảo mật attachment để kịp mốc bàn giao. [ref:CTX-0138],0,0
+CTX-0139,2026-02-28 17:45:00,SG-028,U02,PRJ-01,"Hoàn thành bước kiểm thử đa tab và đồng thời cho phần khóa kỳ trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0139]",0,0
+CTX-0140,2026-02-28 21:06:00,SG-028,U14,PRJ-07,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #14).,1,0
+CTX-0141,2026-03-02 09:06:00,SG-029,U05,PRJ-01,"Đang tập trung chốt tiêu chí nghiệm thu đối với validate chồng lấn thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0141]",0,0
+CTX-0142,2026-03-02 11:52:00,SG-029,U05,PRJ-02,Kiểm tra lại đầu mục log timer của Timer & Tracking Module: đã thực hiện tích hợp giao diện và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0142],0,0
+CTX-0143,2026-03-02 15:10:00,SG-029,U04,PRJ-01,"Buổi sáng làm xác minh tương thích odoo 19 cho chức năng XML view trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0143]",0,0
+CTX-0144,2026-03-02 17:50:00,SG-029,U07,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần tái cấu trúc hàm xử lý liên quan tới bán dịch vụ theo giờ để kịp mốc bàn giao. [ref:CTX-0144],0,0
+CTX-0145,2026-03-02 20:30:00,SG-029,U13,PRJ-02,"Hoàn thành bước khảo sát yêu cầu cho phần mất kết nối mạng trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0145]",0,0
+CTX-0146,2026-03-04 09:02:00,SG-030,U08,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục đồng bộ dữ liệu thử nghiệm hạng mục bản chụp khi nộp (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0146]",0,0
+CTX-0147,2026-03-04 12:05:00,SG-030,U15,PRJ-02,"Đang tập trung kiểm tra log vận hành đối với khóa chống trùng timer thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0147]",0,0
+CTX-0148,2026-03-04 15:14:00,SG-030,U05,PRJ-04,Kiểm tra lại đầu mục tham chiếu chứng từ của Billing & Invoicing: đã thực hiện triển khai code và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0148],0,0
+CTX-0149,2026-03-04 17:31:00,SG-030,U08,PRJ-02,"Buổi sáng làm triển khai code cho chức năng xử lý nhiều tab trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0149]",0,0
+CTX-0150,2026-03-04 20:57:00,SG-030,U02,PRJ-02,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #15).",1,0
+CTX-0151,2026-03-06 09:12:00,SG-031,U03,PRJ-06,"Hoàn thành bước rà soát phân quyền cho phần kiểm tra thông tin có nguồn trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0151]",0,0
+CTX-0152,2026-03-06 11:36:00,SG-031,U11,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm tra log vận hành hạng mục xử lý nhiều tab (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0152]",0,0
+CTX-0153,2026-03-06 14:47:00,SG-031,U04,PRJ-06,"Đang tập trung review pr đối với kiểm thử tích hợp G3 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0153]",0,0
+CTX-0154,2026-03-06 18:06:00,SG-031,U04,PRJ-01,Kiểm tra lại đầu mục migration DB của ERP Timesheet Core: đã thực hiện đóng gói bàn giao và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0154],0,0
+CTX-0155,2026-03-06 20:40:00,SG-031,U04,PRJ-06,"Buổi sáng làm khảo sát yêu cầu cho chức năng lọc bí mật giả trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0155]",0,0
+CTX-0156,2026-03-08 09:07:00,SG-032,U14,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần đóng gói bàn giao liên quan tới cảnh báo quên dừng để kịp mốc bàn giao. [ref:CTX-0156],0,0
+CTX-0157,2026-03-08 11:44:00,SG-032,U03,PRJ-05,"Hoàn thành bước tích hợp giao diện cho phần gán nhãn xếp hạng trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0157]",0,0
+CTX-0158,2026-03-08 14:53:00,SG-032,U02,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục xử lý ca ngoại lệ hạng mục thông báo quản lý (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0158]",0,0
+CTX-0159,2026-03-08 17:49:00,SG-032,U02,PRJ-05,"Đang tập trung chuẩn bị kịch bản demo đối với baseline BM25 thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0159]",0,0
+CTX-0160,2026-03-08 21:00:00,SG-032,U03,PRJ-06,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #16).,1,0
+CTX-0161,2026-03-10 08:37:00,SG-033,U13,PRJ-02,"Buổi sáng làm kiểm tra log vận hành cho chức năng mất kết nối mạng trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0161]",0,0
+CTX-0162,2026-03-10 11:51:00,SG-033,U15,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần xử lý ca ngoại lệ liên quan tới tạo kỳ bảng giờ để kịp mốc bàn giao. [ref:CTX-0162],0,0
+CTX-0163,2026-03-10 15:07:00,SG-033,U09,PRJ-07,"Hoàn thành bước chốt tiêu chí nghiệm thu cho phần ma trận phân quyền trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0163]",0,0
+CTX-0164,2026-03-10 18:01:00,SG-033,U11,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục review pr hạng mục kiểm tra thông tin có nguồn (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0164]",0,0
+CTX-0165,2026-03-10 21:10:00,SG-033,U02,PRJ-02,"Đang tập trung chốt tiêu chí nghiệm thu đối với timer qua nửa đêm thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0165]",0,0
+CTX-0166,2026-03-12 08:54:00,SG-034,U10,PRJ-07,Kiểm tra lại đầu mục kiểm tra hai công ty của Security & Multi-Company: đã thực hiện kiểm thử đa tab và đồng thời và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0166],0,0
+CTX-0167,2026-03-12 12:01:00,SG-034,U06,PRJ-05,"Buổi sáng làm tích hợp giao diện cho chức năng đánh giá NDCG@5 và Recall@5 trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0167]",0,0
+CTX-0168,2026-03-12 15:04:00,SG-034,U01,PRJ-06,Cập nhật tiến độ AI Description Generator (MF07): đã xử lý phần đóng gói bàn giao liên quan tới lọc bí mật giả để kịp mốc bàn giao. [ref:CTX-0168],0,0
+CTX-0169,2026-03-12 17:58:00,SG-034,U03,PRJ-05,"Hoàn thành bước thiết kế kỹ thuật cho phần đánh giá NDCG@5 và Recall@5 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0169]",0,0
+CTX-0170,2026-03-12 21:01:00,SG-034,U03,PRJ-07,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #17).,1,0
+CTX-0171,2026-03-14 09:05:00,SG-035,U13,PRJ-06,"Đang tập trung sửa lỗi phát sinh đối với lọc bí mật giả thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0171]",0,0
+CTX-0172,2026-03-14 12:07:00,SG-035,U09,PRJ-04,Kiểm tra lại đầu mục xuất hóa đơn thử của Billing & Invoicing: đã thực hiện kiểm tra log vận hành và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0172],0,0
+CTX-0173,2026-03-14 14:53:00,SG-035,U03,PRJ-04,"Buổi sáng làm tích hợp giao diện cho chức năng đối soát sau xuất hóa đơn trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0173]",0,0
+CTX-0174,2026-03-14 17:52:00,SG-035,U10,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần chốt tiêu chí nghiệm thu liên quan tới tài khoản demo để kịp mốc bàn giao. [ref:CTX-0174],0,0
+CTX-0175,2026-03-14 20:37:00,SG-035,U02,PRJ-04,"Hoàn thành bước rà soát phân quyền cho phần giữ nguyên hóa đơn gốc trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0175]",0,0
+CTX-0176,2026-03-16 09:02:00,SG-036,U12,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục triển khai code hạng mục chia split theo thời gian (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0176]",0,0
+CTX-0177,2026-03-16 11:50:00,SG-036,U02,PRJ-06,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với đánh giá G2 MF07 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0177]",0,0
+CTX-0178,2026-03-16 15:12:00,SG-036,U04,PRJ-04,Kiểm tra lại đầu mục giữ nguyên hóa đơn gốc của Billing & Invoicing: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0178],0,0
+CTX-0179,2026-03-16 17:34:00,SG-036,U10,PRJ-06,"Buổi sáng làm xác minh tương thích odoo 19 cho chức năng fine-tune sinh mô tả trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0179]",0,0
+CTX-0180,2026-03-16 20:35:00,SG-036,U02,PRJ-10,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #18).",1,0
+CTX-0181,2026-03-18 08:52:00,SG-037,U06,PRJ-01,"Hoàn thành bước xác minh tương thích odoo 19 cho phần XML view trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0181]",0,0
+CTX-0182,2026-03-18 11:55:00,SG-037,U13,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục tích hợp giao diện hạng mục nộp lại sau sửa (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0182]",0,0
+CTX-0183,2026-03-18 14:41:00,SG-037,U12,PRJ-06,"Đang tập trung thiết kế kỹ thuật đối với kiểm thử tích hợp G3 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0183]",0,0
+CTX-0184,2026-03-18 18:09:00,SG-037,U08,PRJ-05,Kiểm tra lại đầu mục kiểm tra rò rỉ dữ liệu của AI Task Suggestion (MF06): đã thực hiện cập nhật tài liệu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0184],0,0
+CTX-0185,2026-03-18 20:49:00,SG-037,U15,PRJ-05,"Buổi sáng làm rà soát phân quyền cho chức năng kiểm tra rò rỉ dữ liệu trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0185]",0,0
+CTX-0186,2026-03-20 08:48:00,SG-038,U08,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần viết unit test liên quan tới rollback giao dịch để kịp mốc bàn giao. [ref:CTX-0186],0,0
+CTX-0187,2026-03-20 11:31:00,SG-038,U10,PRJ-03,"Hoàn thành bước triển khai code cho phần nộp lại sau sửa trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0187]",0,0
+CTX-0188,2026-03-20 14:47:00,SG-038,U02,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục đóng gói bàn giao hạng mục timer qua nửa đêm (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0188]",0,0
+CTX-0189,2026-03-20 18:01:00,SG-038,U02,PRJ-01,"Đang tập trung khảo sát yêu cầu đối với khóa kỳ thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0189]",0,0
+CTX-0190,2026-03-20 21:12:00,SG-038,U07,PRJ-02,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #19).,1,0
+CTX-0191,2026-03-22 09:07:00,SG-039,U13,PRJ-06,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng baseline tóm tắt trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0191]",0,0
+CTX-0192,2026-03-22 12:07:00,SG-039,U09,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới xử lý lỗi bàn giao để kịp mốc bàn giao. [ref:CTX-0192],0,0
+CTX-0193,2026-03-22 14:46:00,SG-039,U08,PRJ-07,"Hoàn thành bước review pr cho phần ma trận phân quyền trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0193]",0,0
+CTX-0194,2026-03-22 18:13:00,SG-039,U07,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục sửa lỗi phát sinh hạng mục nộp lại sau sửa (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0194]",0,0
+CTX-0195,2026-03-22 21:11:00,SG-039,U05,PRJ-07,"Đang tập trung khảo sát yêu cầu đối với ngăn ghi đè phiên bản thuộc Security & Multi-Company, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0195]",0,0
+CTX-0196,2026-03-24 08:46:00,SG-040,U12,PRJ-06,Kiểm tra lại đầu mục cảnh báo mâu thuẫn nguồn của AI Description Generator (MF07): đã thực hiện rà soát phân quyền và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0196],0,0
+CTX-0197,2026-03-24 11:45:00,SG-040,U13,PRJ-05,"Buổi sáng làm kiểm thử biên cho chức năng baseline BM25 trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0197]",0,0
+CTX-0198,2026-03-24 14:43:00,SG-040,U11,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần cập nhật tài liệu liên quan tới log timer để kịp mốc bàn giao. [ref:CTX-0198],0,0
+CTX-0199,2026-03-24 17:35:00,SG-040,U14,PRJ-06,"Hoàn thành bước kiểm thử biên cho phần thu thập dữ liệu MF07 trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0199]",0,0
+CTX-0200,2026-03-24 20:40:00,SG-040,U09,PRJ-05,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #20).,1,0
+CTX-0201,2026-03-26 09:14:00,SG-041,U05,PRJ-01,"Đang tập trung tái cấu trúc hàm xử lý đối với khóa kỳ thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0201]",0,0
+CTX-0202,2026-03-26 12:10:00,SG-041,U10,PRJ-04,Kiểm tra lại đầu mục lọc giờ đã duyệt của Billing & Invoicing: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0202],0,0
+CTX-0203,2026-03-26 15:11:00,SG-041,U10,PRJ-02,"Buổi sáng làm kiểm thử biên cho chức năng timer qua nửa đêm trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0203]",0,0
+CTX-0204,2026-03-26 18:13:00,SG-041,U04,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần tích hợp giao diện liên quan tới ma trận phân quyền để kịp mốc bàn giao. [ref:CTX-0204],0,0
+CTX-0205,2026-03-26 20:54:00,SG-041,U04,PRJ-06,"Hoàn thành bước cập nhật tài liệu cho phần đánh giá G2 MF07 trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0205]",0,0
+CTX-0206,2026-03-28 08:46:00,SG-042,U07,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục tối ưu hiệu năng hạng mục widget đếm giờ (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0206]",0,0
+CTX-0207,2026-03-28 11:37:00,SG-042,U11,PRJ-01,"Đang tập trung cập nhật tài liệu đối với validate chồng lấn thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0207]",0,0
+CTX-0208,2026-03-28 14:42:00,SG-042,U07,PRJ-03,Kiểm tra lại đầu mục lịch sử trạng thái của Approval Workflow: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0208],0,0
+CTX-0209,2026-03-28 17:48:00,SG-042,U04,PRJ-07,"Buổi sáng làm kiểm thử biên cho chức năng cơ chế chạy nền AI trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0209]",0,0
+CTX-0210,2026-03-28 20:58:00,SG-042,U06,PRJ-04,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #21).",1,0
+CTX-0211,2026-03-30 09:14:00,SG-043,U07,PRJ-05,"Hoàn thành bước tích hợp giao diện cho phần thu thập dữ liệu MF06 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0211]",0,0
+CTX-0212,2026-03-30 11:33:00,SG-043,U11,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm thử biên hạng mục tài khoản demo (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0212]",0,0
+CTX-0213,2026-03-30 14:32:00,SG-043,U07,PRJ-01,"Đang tập trung xử lý ca ngoại lệ đối với form nhập giờ thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0213]",0,0
+CTX-0214,2026-03-30 17:32:00,SG-043,U04,PRJ-06,Kiểm tra lại đầu mục kiểm thử tích hợp G3 của AI Description Generator (MF07): đã thực hiện cập nhật tài liệu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0214],0,0
+CTX-0215,2026-03-30 20:50:00,SG-043,U15,PRJ-06,"Buổi sáng làm kiểm thử biên cho chức năng fine-tune sinh mô tả trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0215]",0,0
+CTX-0216,2026-04-01 08:47:00,SG-044,U09,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới đơn giá lịch sử để kịp mốc bàn giao. [ref:CTX-0216],0,0
+CTX-0217,2026-04-01 11:40:00,SG-044,U15,PRJ-04,"Hoàn thành bước kiểm thử biên cho phần chống bàn giao trùng trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0217]",0,0
+CTX-0218,2026-04-01 14:42:00,SG-044,U01,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục sửa lỗi phát sinh hạng mục đồng bộ state reload (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0218]",0,0
+CTX-0219,2026-04-01 17:37:00,SG-044,U03,PRJ-06,"Đang tập trung kiểm tra log vận hành đối với thu thập dữ liệu MF07 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0219]",0,0
+CTX-0220,2026-04-01 20:39:00,SG-044,U06,PRJ-02,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #22).,1,0
+CTX-0221,2026-04-03 09:12:00,SG-045,U03,PRJ-06,"Buổi sáng làm đóng gói bàn giao cho chức năng kiểm thử tích hợp G3 trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0221]",0,0
+CTX-0222,2026-04-03 12:01:00,SG-045,U03,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần kiểm thử biên liên quan tới cơ chế chạy nền AI để kịp mốc bàn giao. [ref:CTX-0222],0,0
+CTX-0223,2026-04-03 14:36:00,SG-045,U06,PRJ-04,"Hoàn thành bước triển khai code cho phần yêu cầu điều chỉnh giờ trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0223]",0,0
+CTX-0224,2026-04-03 17:47:00,SG-045,U01,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục tái cấu trúc hàm xử lý hạng mục ma trận phân quyền (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0224]",0,0
+CTX-0225,2026-04-03 21:06:00,SG-045,U05,PRJ-02,"Đang tập trung sửa lỗi phát sinh đối với timer qua nửa đêm thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0225]",0,0
+CTX-0226,2026-04-05 08:34:00,SG-046,U14,PRJ-06,Kiểm tra lại đầu mục cảnh báo mâu thuẫn nguồn của AI Description Generator (MF07): đã thực hiện khảo sát yêu cầu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0226],0,0
+CTX-0227,2026-04-05 11:31:00,SG-046,U10,PRJ-03,"Buổi sáng làm kiểm thử biên cho chức năng gửi duyệt theo kỳ trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0227]",0,0
+CTX-0228,2026-04-05 15:01:00,SG-046,U03,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần tối ưu hiệu năng liên quan tới kiểm tra rò rỉ dữ liệu để kịp mốc bàn giao. [ref:CTX-0228],0,0
+CTX-0229,2026-04-05 17:42:00,SG-046,U13,PRJ-06,"Hoàn thành bước triển khai code cho phần thu thập dữ liệu MF07 trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0229]",0,0
+CTX-0230,2026-04-05 20:53:00,SG-046,U03,PRJ-10,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #23).,1,0
+CTX-0231,2026-04-07 09:11:00,SG-047,U14,PRJ-02,"Đang tập trung xác minh tương thích odoo 19 đối với đồng bộ state reload thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0231]",0,0
+CTX-0232,2026-04-07 11:49:00,SG-047,U02,PRJ-02,Kiểm tra lại đầu mục đồng bộ state reload của Timer & Tracking Module: đã thực hiện sửa lỗi phát sinh và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0232],0,0
+CTX-0233,2026-04-07 15:05:00,SG-047,U11,PRJ-01,"Buổi sáng làm tái cấu trúc hàm xử lý cho chức năng XML view trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0233]",0,0
+CTX-0234,2026-04-07 17:52:00,SG-047,U02,PRJ-03,Cập nhật tiến độ Approval Workflow: đã xử lý phần thiết kế kỹ thuật liên quan tới duyệt đồng thời để kịp mốc bàn giao. [ref:CTX-0234],0,0
+CTX-0235,2026-04-07 20:41:00,SG-047,U02,PRJ-05,"Hoàn thành bước sửa lỗi phát sinh cho phần thu thập dữ liệu MF06 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0235]",0,0
+CTX-0236,2026-04-09 09:12:00,SG-048,U14,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục thiết kế kỹ thuật hạng mục huấn luyện mô hình ranking (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0236]",0,0
+CTX-0237,2026-04-09 11:46:00,SG-048,U07,PRJ-07,"Đang tập trung đóng gói bàn giao đối với thu hồi quyền tức thời thuộc Security & Multi-Company, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0237]",0,0
+CTX-0238,2026-04-09 14:59:00,SG-048,U14,PRJ-05,Kiểm tra lại đầu mục gán nhãn xếp hạng của AI Task Suggestion (MF06): đã thực hiện chuẩn bị kịch bản demo và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0238],0,0
+CTX-0239,2026-04-09 17:49:00,SG-048,U04,PRJ-01,"Buổi sáng làm đóng gói bàn giao cho chức năng model analytic.line trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0239]",0,0
+CTX-0240,2026-04-09 20:31:00,SG-048,U08,PRJ-04,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #24).",1,0
+CTX-0241,2026-04-11 08:49:00,SG-049,U05,PRJ-05,"Hoàn thành bước chuẩn bị kịch bản demo cho phần đánh giá NDCG@5 và Recall@5 trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0241]",0,0
+CTX-0242,2026-04-11 12:01:00,SG-049,U04,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục tối ưu hiệu năng hạng mục gắn Top 3 vào form nháp (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0242]",0,0
+CTX-0243,2026-04-11 14:55:00,SG-049,U11,PRJ-01,"Đang tập trung sửa lỗi phát sinh đối với tài khoản demo thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0243]",0,0
+CTX-0244,2026-04-11 18:07:00,SG-049,U10,PRJ-07,Kiểm tra lại đầu mục kiểm tra hai công ty của Security & Multi-Company: đã thực hiện khảo sát yêu cầu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0244],0,0
+CTX-0245,2026-04-11 21:01:00,SG-049,U01,PRJ-03,"Buổi sáng làm tích hợp giao diện cho chức năng phân quyền duyệt theo dự án trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0245]",0,0
+CTX-0246,2026-04-13 08:56:00,SG-050,U07,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần chuẩn bị kịch bản demo liên quan tới gắn Top 3 vào form nháp để kịp mốc bàn giao. [ref:CTX-0246],0,0
+CTX-0247,2026-04-13 11:48:00,SG-050,U14,PRJ-02,"Hoàn thành bước kiểm tra log vận hành cho phần liên kết dòng giờ trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0247]",0,0
+CTX-0248,2026-04-13 15:15:00,SG-050,U14,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục tối ưu hiệu năng hạng mục chống job mồ côi (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0248]",0,0
+CTX-0249,2026-04-13 17:53:00,SG-050,U08,PRJ-05,"Đang tập trung review pr đối với gắn Top 3 vào form nháp thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0249]",0,0
+CTX-0250,2026-04-13 20:41:00,SG-050,U03,PRJ-04,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #25).,1,0
+CTX-0251,2026-04-15 08:31:00,SG-051,U09,PRJ-04,"Buổi sáng làm tích hợp giao diện cho chức năng đơn giá lịch sử trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0251]",0,0
+CTX-0252,2026-04-15 11:51:00,SG-051,U03,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần thiết kế kỹ thuật liên quan tới kiểm tra rò rỉ dữ liệu để kịp mốc bàn giao. [ref:CTX-0252],0,0
+CTX-0253,2026-04-15 14:52:00,SG-051,U10,PRJ-01,"Hoàn thành bước chốt tiêu chí nghiệm thu cho phần cài đặt add-on trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0253]",0,0
+CTX-0254,2026-04-15 17:58:00,SG-051,U02,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục tái cấu trúc hàm xử lý hạng mục huấn luyện mô hình ranking (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0254]",0,0
+CTX-0255,2026-04-15 20:36:00,SG-051,U04,PRJ-02,"Đang tập trung triển khai code đối với widget đếm giờ thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0255]",0,0
+CTX-0256,2026-04-17 09:02:00,SG-052,U01,PRJ-06,Kiểm tra lại đầu mục thang chấm mô tả của AI Description Generator (MF07): đã thực hiện khảo sát yêu cầu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0256],0,0
+CTX-0257,2026-04-17 11:58:00,SG-052,U04,PRJ-05,"Buổi sáng làm rà soát phân quyền cho chức năng tạo mẫu âm khó trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0257]",0,0
+CTX-0258,2026-04-17 14:47:00,SG-052,U15,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần triển khai code liên quan tới xuất hóa đơn thử để kịp mốc bàn giao. [ref:CTX-0258],0,0
+CTX-0259,2026-04-17 17:44:00,SG-052,U14,PRJ-02,"Hoàn thành bước triển khai code cho phần mất kết nối mạng trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0259]",0,0
+CTX-0260,2026-04-17 20:39:00,SG-052,U12,PRJ-01,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #26).,1,0
+CTX-0261,2026-04-19 08:55:00,SG-053,U07,PRJ-01,"Đang tập trung chốt tiêu chí nghiệm thu đối với quy tắc làm tròn thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0261]",0,0
+CTX-0262,2026-04-19 11:56:00,SG-053,U11,PRJ-05,Kiểm tra lại đầu mục gán nhãn xếp hạng của AI Task Suggestion (MF06): đã thực hiện viết unit test và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0262],0,0
+CTX-0263,2026-04-19 15:14:00,SG-053,U13,PRJ-05,"Buổi sáng làm review pr cho chức năng gán nhãn xếp hạng trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0263]",0,0
+CTX-0264,2026-04-19 17:52:00,SG-053,U15,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần cập nhật tài liệu liên quan tới rollback giao dịch để kịp mốc bàn giao. [ref:CTX-0264],0,0
+CTX-0265,2026-04-19 20:38:00,SG-053,U13,PRJ-06,"Hoàn thành bước tối ưu hiệu năng cho phần baseline tóm tắt trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0265]",0,0
+CTX-0266,2026-04-21 08:40:00,SG-054,U02,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục review pr hạng mục khóa kỳ (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0266]",0,0
+CTX-0267,2026-04-21 11:57:00,SG-054,U02,PRJ-06,"Đang tập trung tích hợp giao diện đối với thang chấm mô tả thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0267]",0,0
+CTX-0268,2026-04-21 14:33:00,SG-054,U01,PRJ-07,Kiểm tra lại đầu mục rollback giao dịch của Security & Multi-Company: đã thực hiện kiểm tra log vận hành và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0268],0,0
+CTX-0269,2026-04-21 18:07:00,SG-054,U07,PRJ-06,"Buổi sáng làm kiểm thử đa tab và đồng thời cho chức năng gắn mô tả vào form Odoo trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0269]",0,0
+CTX-0270,2026-04-21 21:15:00,SG-054,U09,PRJ-07,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #27).",1,0
+CTX-0271,2026-04-23 08:59:00,SG-055,U10,PRJ-02,"Hoàn thành bước khảo sát yêu cầu cho phần nút Start/Stop trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0271]",0,0
+CTX-0272,2026-04-23 11:43:00,SG-055,U07,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm tra log vận hành hạng mục baseline BM25 (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0272]",0,0
+CTX-0273,2026-04-23 14:46:00,SG-055,U15,PRJ-06,"Đang tập trung tái cấu trúc hàm xử lý đối với kiểm thử tích hợp G3 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0273]",0,0
+CTX-0274,2026-04-23 17:39:00,SG-055,U11,PRJ-06,Kiểm tra lại đầu mục thang chấm mô tả của AI Description Generator (MF07): đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0274],0,0
+CTX-0275,2026-04-23 21:14:00,SG-055,U14,PRJ-03,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng gửi duyệt theo kỳ trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0275]",0,0
+CTX-0276,2026-04-25 08:56:00,SG-056,U03,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần tối ưu hiệu năng liên quan tới khóa chống trùng timer để kịp mốc bàn giao. [ref:CTX-0276],0,0
+CTX-0277,2026-04-25 11:53:00,SG-056,U12,PRJ-04,"Hoàn thành bước thiết kế kỹ thuật cho phần lọc giờ đã duyệt trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0277]",0,0
+CTX-0278,2026-04-25 14:49:00,SG-056,U06,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục khảo sát yêu cầu hạng mục thông báo quản lý (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0278]",0,0
+CTX-0279,2026-04-25 17:32:00,SG-056,U11,PRJ-05,"Đang tập trung chốt tiêu chí nghiệm thu đối với tạo mẫu âm khó thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0279]",0,0
+CTX-0280,2026-04-25 21:08:00,SG-056,U13,PRJ-03,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #28).,1,0
+CTX-0281,2026-04-27 08:50:00,SG-057,U13,PRJ-01,"Buổi sáng làm triển khai code cho chức năng API nhập tay trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0281]",0,0
+CTX-0282,2026-04-27 12:11:00,SG-057,U04,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần thiết kế kỹ thuật liên quan tới API nhập tay để kịp mốc bàn giao. [ref:CTX-0282],0,0
+CTX-0283,2026-04-27 15:11:00,SG-057,U08,PRJ-02,"Hoàn thành bước kiểm tra log vận hành cho phần xử lý nhiều tab trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0283]",0,0
+CTX-0284,2026-04-27 18:00:00,SG-057,U08,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục chuẩn bị kịch bản demo hạng mục thang chấm mô tả (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0284]",0,0
+CTX-0285,2026-04-27 21:15:00,SG-057,U13,PRJ-06,"Đang tập trung kiểm thử biên đối với kiểm thử tích hợp G3 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0285]",0,0
+CTX-0286,2026-04-29 08:31:00,SG-058,U14,PRJ-04,Kiểm tra lại đầu mục giữ nguyên hóa đơn gốc của Billing & Invoicing: đã thực hiện tái cấu trúc hàm xử lý và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0286],0,0
+CTX-0287,2026-04-29 11:37:00,SG-058,U07,PRJ-02,"Buổi sáng làm viết unit test cho chức năng nút Start/Stop trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0287]",0,0
+CTX-0288,2026-04-29 15:13:00,SG-058,U03,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần kiểm thử biên liên quan tới widget đếm giờ để kịp mốc bàn giao. [ref:CTX-0288],0,0
+CTX-0289,2026-04-29 17:50:00,SG-058,U15,PRJ-02,"Hoàn thành bước rà soát phân quyền cho phần mất kết nối mạng trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0289]",0,0
+CTX-0290,2026-04-29 21:08:00,SG-058,U04,PRJ-10,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #29).,1,0
+CTX-0291,2026-05-01 09:05:00,SG-059,U01,PRJ-05,"Đang tập trung kiểm tra log vận hành đối với gán nhãn xếp hạng thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0291]",0,0
+CTX-0292,2026-05-01 12:13:00,SG-059,U06,PRJ-02,Kiểm tra lại đầu mục nút Start/Stop của Timer & Tracking Module: đã thực hiện review pr và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0292],0,0
+CTX-0293,2026-05-01 14:35:00,SG-059,U08,PRJ-07,"Buổi sáng làm triển khai code cho chức năng bảo mật attachment trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0293]",0,0
+CTX-0294,2026-05-01 18:05:00,SG-059,U03,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần tối ưu hiệu năng liên quan tới huấn luyện mô hình ranking để kịp mốc bàn giao. [ref:CTX-0294],0,0
+CTX-0295,2026-05-01 21:00:00,SG-059,U12,PRJ-03,"Hoàn thành bước đóng gói bàn giao cho phần lịch sử trạng thái trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0295]",0,0
+CTX-0296,2026-05-03 09:02:00,SG-060,U01,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục tái cấu trúc hàm xử lý hạng mục khóa chỉnh sửa kỳ (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0296]",0,0
+CTX-0297,2026-05-03 11:37:00,SG-060,U11,PRJ-02,"Đang tập trung kiểm thử biên đối với mất kết nối mạng thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0297]",0,0
+CTX-0298,2026-05-03 14:46:00,SG-060,U10,PRJ-05,Kiểm tra lại đầu mục huấn luyện mô hình ranking của AI Task Suggestion (MF06): đã thực hiện review pr và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0298],0,0
+CTX-0299,2026-05-03 17:38:00,SG-060,U06,PRJ-07,"Buổi sáng làm viết unit test cho chức năng rollback giao dịch trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0299]",0,0
+CTX-0300,2026-05-03 21:01:00,SG-060,U09,PRJ-07,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #30).",1,0
+CTX-0301,2026-05-05 08:37:00,SG-061,U18,PRJ-09,"Hoàn thành bước xử lý ca ngoại lệ cho phần quyền truy cập dự án khách trong phân hệ Client Portal & CRM, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0301]",0,1
+CTX-0302,2026-05-05 11:30:00,SG-061,U07,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục chốt tiêu chí nghiệm thu hạng mục xử lý nhiều tab (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0302]",0,1
+CTX-0303,2026-05-05 15:13:00,SG-061,U04,PRJ-04,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với đơn giá lịch sử thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0303]",0,1
+CTX-0304,2026-05-05 18:01:00,SG-061,U04,PRJ-04,Kiểm tra lại đầu mục tham chiếu chứng từ của Billing & Invoicing: đã thực hiện viết unit test và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0304],0,1
+CTX-0305,2026-05-05 20:55:00,SG-061,U05,PRJ-02,"Buổi sáng làm review pr cho chức năng khóa chống trùng timer trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0305]",0,0
+CTX-0306,2026-05-07 09:13:00,SG-062,U17,PRJ-09,Cập nhật tiến độ Client Portal & CRM: đã xử lý phần tích hợp giao diện liên quan tới lịch sử trao đổi khách để kịp mốc bàn giao. [ref:CTX-0306],0,1
+CTX-0307,2026-05-07 11:44:00,SG-062,U05,PRJ-06,"Hoàn thành bước rà soát phân quyền cho phần baseline tóm tắt trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0307]",0,1
+CTX-0308,2026-05-07 15:13:00,SG-062,U13,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục review pr hạng mục gắn mô tả vào form Odoo (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0308]",0,1
+CTX-0309,2026-05-07 17:56:00,SG-062,U04,PRJ-03,"Đang tập trung thiết kế kỹ thuật đối với khóa chỉnh sửa kỳ thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0309]",0,1
+CTX-0310,2026-05-07 20:44:00,SG-062,U09,PRJ-01,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #31).,1,0
+CTX-0311,2026-05-09 08:31:00,SG-063,U17,PRJ-09,"Buổi sáng làm cập nhật tài liệu cho chức năng chặn tự gửi khách trong Client Portal & CRM, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0311]",0,1
+CTX-0312,2026-05-09 12:10:00,SG-063,U03,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần khảo sát yêu cầu liên quan tới bảo mật export dữ liệu để kịp mốc bàn giao. [ref:CTX-0312],0,1
+CTX-0313,2026-05-09 14:46:00,SG-063,U02,PRJ-03,"Hoàn thành bước kiểm thử biên cho phần nộp lại sau sửa trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0313]",0,1
+CTX-0314,2026-05-09 17:45:00,SG-063,U10,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục chuẩn bị kịch bản demo hạng mục XML view (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0314]",0,1
+CTX-0315,2026-05-09 20:54:00,SG-063,U01,PRJ-04,"Đang tập trung thiết kế kỹ thuật đối với chống bàn giao trùng thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0315]",0,1
+CTX-0316,2026-05-11 08:34:00,SG-064,U16,PRJ-09,Kiểm tra lại đầu mục gắn hợp đồng dịch vụ của Client Portal & CRM: đã thực hiện kiểm thử biên và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0316],0,1
+CTX-0317,2026-05-11 11:56:00,SG-064,U04,PRJ-03,"Buổi sáng làm xác minh tương thích odoo 19 cho chức năng phân quyền duyệt theo dự án trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0317]",0,1
+CTX-0318,2026-05-11 15:13:00,SG-064,U13,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần kiểm tra log vận hành liên quan tới khóa kỳ để kịp mốc bàn giao. [ref:CTX-0318],0,1
+CTX-0319,2026-05-11 17:34:00,SG-064,U03,PRJ-07,"Hoàn thành bước tích hợp giao diện cho phần ma trận phân quyền trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0319]",0,0
+CTX-0320,2026-05-11 21:09:00,SG-064,U06,PRJ-08,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #32).,1,0
+CTX-0321,2026-05-13 08:52:00,SG-065,U17,PRJ-09,"Đang tập trung đóng gói bàn giao đối với cổng xem tiến độ thuộc Client Portal & CRM, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0321]",0,1
+CTX-0322,2026-05-13 12:07:00,SG-065,U11,PRJ-07,Kiểm tra lại đầu mục chống job mồ côi của Security & Multi-Company: đã thực hiện kiểm thử biên và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0322],0,1
+CTX-0323,2026-05-13 14:52:00,SG-065,U02,PRJ-03,"Buổi sáng làm khảo sát yêu cầu cho chức năng tạo kỳ bảng giờ trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0323]",0,1
+CTX-0324,2026-05-13 18:14:00,SG-065,U07,PRJ-05,Cập nhật tiến độ AI Task Suggestion (MF06): đã xử lý phần xác minh tương thích odoo 19 liên quan tới đánh giá NDCG@5 và Recall@5 để kịp mốc bàn giao. [ref:CTX-0324],0,1
+CTX-0325,2026-05-13 20:59:00,SG-065,U15,PRJ-01,"Hoàn thành bước kiểm thử biên cho phần cài đặt add-on trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0325]",0,1
+CTX-0326,2026-05-15 09:00:00,SG-066,U18,PRJ-09,"Trao đổi nhanh với nhóm rồi tiếp tục cập nhật tài liệu hạng mục chặn tự gửi khách (Client Portal & CRM), xử lý xong các điểm vướng chính. [ref:CTX-0326]",0,1
+CTX-0327,2026-05-15 11:30:00,SG-066,U12,PRJ-01,"Đang tập trung rà soát phân quyền đối với XML view thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0327]",0,1
+CTX-0328,2026-05-15 14:53:00,SG-066,U01,PRJ-01,Kiểm tra lại đầu mục cài đặt add-on của ERP Timesheet Core: đã thực hiện chuẩn bị kịch bản demo và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0328],0,1
+CTX-0329,2026-05-15 18:05:00,SG-066,U06,PRJ-03,"Buổi sáng làm viết unit test cho chức năng nộp lại sau sửa trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0329]",0,1
+CTX-0330,2026-05-15 20:38:00,SG-066,U04,PRJ-07,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #33).",1,0
+CTX-0331,2026-05-17 09:03:00,SG-067,U17,PRJ-09,"Hoàn thành bước đóng gói bàn giao cho phần gửi xác nhận công việc trong phân hệ Client Portal & CRM, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0331]",0,1
+CTX-0332,2026-05-17 11:54:00,SG-067,U12,PRJ-04,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm thử biên hạng mục xuất hóa đơn thử (Billing & Invoicing), xử lý xong các điểm vướng chính. [ref:CTX-0332]",0,1
+CTX-0333,2026-05-17 15:04:00,SG-067,U11,PRJ-04,"Đang tập trung triển khai code đối với bán dịch vụ theo giờ thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0333]",0,1
+CTX-0334,2026-05-17 18:02:00,SG-067,U15,PRJ-06,Kiểm tra lại đầu mục kiểm thử tích hợp G3 của AI Description Generator (MF07): đã thực hiện tái cấu trúc hàm xử lý và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0334],0,0
+CTX-0335,2026-05-17 20:40:00,SG-067,U11,PRJ-06,"Buổi sáng làm thiết kế kỹ thuật cho chức năng kiểm tra thông tin có nguồn trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0335]",0,1
+CTX-0336,2026-05-19 09:15:00,SG-068,U17,PRJ-09,Cập nhật tiến độ Client Portal & CRM: đã xử lý phần chốt tiêu chí nghiệm thu liên quan tới quyền truy cập dự án khách để kịp mốc bàn giao. [ref:CTX-0336],0,1
+CTX-0337,2026-05-19 11:32:00,SG-068,U04,PRJ-03,"Hoàn thành bước sửa lỗi phát sinh cho phần gửi duyệt theo kỳ trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0337]",0,0
+CTX-0338,2026-05-19 15:06:00,SG-068,U08,PRJ-02,"Trao đổi nhanh với nhóm rồi tiếp tục thiết kế kỹ thuật hạng mục log timer (Timer & Tracking Module), xử lý xong các điểm vướng chính. [ref:CTX-0338]",0,1
+CTX-0339,2026-05-19 17:52:00,SG-068,U05,PRJ-03,"Đang tập trung rà soát phân quyền đối với phân quyền duyệt theo dự án thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0339]",0,1
+CTX-0340,2026-05-19 20:53:00,SG-068,U11,PRJ-08,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #34).,1,0
+CTX-0341,2026-05-21 08:35:00,SG-069,U16,PRJ-09,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng cổng xem tiến độ trong Client Portal & CRM, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0341]",0,1
+CTX-0342,2026-05-21 11:42:00,SG-069,U05,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần viết unit test liên quan tới giữ nguyên hóa đơn gốc để kịp mốc bàn giao. [ref:CTX-0342],0,1
+CTX-0343,2026-05-21 14:47:00,SG-069,U05,PRJ-02,"Hoàn thành bước xử lý ca ngoại lệ cho phần liên kết dòng giờ trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0343]",0,1
+CTX-0344,2026-05-21 17:48:00,SG-069,U11,PRJ-04,"Trao đổi nhanh với nhóm rồi tiếp tục chuẩn bị kịch bản demo hạng mục đối soát sau xuất hóa đơn (Billing & Invoicing), xử lý xong các điểm vướng chính. [ref:CTX-0344]",0,1
+CTX-0345,2026-05-21 20:39:00,SG-069,U07,PRJ-05,"Đang tập trung tích hợp giao diện đối với thu thập dữ liệu MF06 thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0345]",0,0
+CTX-0346,2026-05-23 08:59:00,SG-070,U18,PRJ-09,Kiểm tra lại đầu mục chặn tự gửi khách của Client Portal & CRM: đã thực hiện sửa lỗi phát sinh và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0346],0,1
+CTX-0347,2026-05-23 11:43:00,SG-070,U10,PRJ-05,"Buổi sáng làm kiểm thử đa tab và đồng thời cho chức năng kiểm tra rò rỉ dữ liệu trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0347]",0,1
+CTX-0348,2026-05-23 14:30:00,SG-070,U11,PRJ-06,Cập nhật tiến độ AI Description Generator (MF07): đã xử lý phần viết unit test liên quan tới thang chấm mô tả để kịp mốc bàn giao. [ref:CTX-0348],0,1
+CTX-0349,2026-05-23 18:04:00,SG-070,U11,PRJ-04,"Hoàn thành bước kiểm tra log vận hành cho phần bán dịch vụ theo giờ trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0349]",0,1
+CTX-0350,2026-05-23 21:08:00,SG-070,U13,PRJ-10,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #35).,1,0
+CTX-0351,2026-05-25 09:06:00,SG-071,U18,PRJ-09,"Đang tập trung chốt tiêu chí nghiệm thu đối với phân công nhân sự dự án thuộc Client Portal & CRM, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0351]",0,1
+CTX-0352,2026-05-25 12:08:00,SG-071,U04,PRJ-06,Kiểm tra lại đầu mục thu thập dữ liệu MF07 của AI Description Generator (MF07): đã thực hiện khảo sát yêu cầu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0352],0,1
+CTX-0353,2026-05-25 15:03:00,SG-071,U14,PRJ-01,"Buổi sáng làm viết unit test cho chức năng XML view trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0353]",0,1
+CTX-0354,2026-05-25 17:40:00,SG-071,U03,PRJ-02,Cập nhật tiến độ Timer & Tracking Module: đã xử lý phần kiểm thử biên liên quan tới khóa chống trùng timer để kịp mốc bàn giao. [ref:CTX-0354],0,1
+CTX-0355,2026-05-25 20:43:00,SG-071,U04,PRJ-04,"Hoàn thành bước tích hợp giao diện cho phần lọc giờ đã duyệt trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0355]",0,1
+CTX-0356,2026-05-27 08:42:00,SG-072,U17,PRJ-09,"Trao đổi nhanh với nhóm rồi tiếp tục cập nhật tài liệu hạng mục cảnh báo vượt giờ hợp đồng (Client Portal & CRM), xử lý xong các điểm vướng chính. [ref:CTX-0356]",0,1
+CTX-0357,2026-05-27 11:45:00,SG-072,U11,PRJ-06,"Đang tập trung tái cấu trúc hàm xử lý đối với baseline tóm tắt thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0357]",0,1
+CTX-0358,2026-05-27 14:52:00,SG-072,U13,PRJ-04,Kiểm tra lại đầu mục bán dịch vụ theo giờ của Billing & Invoicing: đã thực hiện chuẩn bị kịch bản demo và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0358],0,1
+CTX-0359,2026-05-27 17:57:00,SG-072,U15,PRJ-05,"Buổi sáng làm xác minh tương thích odoo 19 cho chức năng huấn luyện mô hình ranking trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0359]",0,1
+CTX-0360,2026-05-27 20:40:00,SG-072,U18,PRJ-05,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #36).",1,1
+CTX-0361,2026-05-29 09:05:00,SG-073,U17,PRJ-09,"Hoàn thành bước rà soát phân quyền cho phần gắn hợp đồng dịch vụ trong phân hệ Client Portal & CRM, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0361]",0,1
+CTX-0362,2026-05-29 11:40:00,SG-073,U10,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục xác minh tương thích odoo 19 hạng mục nộp lại sau sửa (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0362]",0,1
+CTX-0363,2026-05-29 14:59:00,SG-073,U09,PRJ-04,"Đang tập trung khảo sát yêu cầu đối với xử lý lỗi bàn giao thuộc Billing & Invoicing, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0363]",0,1
+CTX-0364,2026-05-29 18:15:00,SG-073,U09,PRJ-02,Kiểm tra lại đầu mục timer qua nửa đêm của Timer & Tracking Module: đã thực hiện đóng gói bàn giao và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0364],0,0
+CTX-0365,2026-05-29 20:45:00,SG-073,U06,PRJ-05,"Buổi sáng làm tái cấu trúc hàm xử lý cho chức năng kiểm tra rò rỉ dữ liệu trong AI Task Suggestion (MF06), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0365]",0,1
+CTX-0366,2026-05-31 08:41:00,SG-074,U16,PRJ-09,Cập nhật tiến độ Client Portal & CRM: đã xử lý phần chốt tiêu chí nghiệm thu liên quan tới cổng xem tiến độ để kịp mốc bàn giao. [ref:CTX-0366],0,1
+CTX-0367,2026-05-31 11:47:00,SG-074,U11,PRJ-02,"Hoàn thành bước tích hợp giao diện cho phần đồng bộ state reload trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0367]",0,1
+CTX-0368,2026-05-31 15:14:00,SG-074,U01,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục xác minh tương thích odoo 19 hạng mục cài đặt add-on (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0368]",0,1
+CTX-0369,2026-05-31 17:54:00,SG-074,U10,PRJ-03,"Đang tập trung kiểm tra log vận hành đối với tạo kỳ bảng giờ thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0369]",0,1
+CTX-0370,2026-05-31 20:42:00,SG-074,U08,PRJ-02,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #37).,1,0
+CTX-0371,2026-06-02 08:50:00,SG-075,U16,PRJ-09,"Buổi sáng làm viết unit test cho chức năng gửi xác nhận công việc trong Client Portal & CRM, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0371]",0,1
+CTX-0372,2026-06-02 11:52:00,SG-075,U06,PRJ-04,Cập nhật tiến độ Billing & Invoicing: đã xử lý phần triển khai code liên quan tới yêu cầu điều chỉnh giờ để kịp mốc bàn giao. [ref:CTX-0372],0,0
+CTX-0373,2026-06-02 14:34:00,SG-075,U08,PRJ-07,"Hoàn thành bước review pr cho phần chống job mồ côi trong phân hệ Security & Multi-Company, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0373]",0,1
+CTX-0374,2026-06-02 18:08:00,SG-075,U07,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục viết unit test hạng mục thang chấm mô tả (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0374]",0,1
+CTX-0375,2026-06-02 20:50:00,SG-075,U15,PRJ-07,"Đang tập trung đồng bộ dữ liệu thử nghiệm đối với bảo mật export dữ liệu thuộc Security & Multi-Company, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0375]",0,1
+CTX-0376,2026-06-04 08:50:00,SG-076,U18,PRJ-09,Kiểm tra lại đầu mục lịch sử trao đổi khách của Client Portal & CRM: đã thực hiện xử lý ca ngoại lệ và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0376],0,1
+CTX-0377,2026-06-04 11:44:00,SG-076,U02,PRJ-06,"Buổi sáng làm rà soát phân quyền cho chức năng thang chấm mô tả trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0377]",0,1
+CTX-0378,2026-06-04 14:45:00,SG-076,U05,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần chuẩn bị kịch bản demo liên quan tới kiểm tra RPC để kịp mốc bàn giao. [ref:CTX-0378],0,1
+CTX-0379,2026-06-04 18:11:00,SG-076,U07,PRJ-01,"Hoàn thành bước xác minh tương thích odoo 19 cho phần quy tắc làm tròn trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0379]",0,0
+CTX-0380,2026-06-04 20:32:00,SG-076,U14,PRJ-09,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #38).,1,0
+CTX-0381,2026-06-06 08:43:00,SG-077,U16,PRJ-09,"Đang tập trung kiểm thử đa tab và đồng thời đối với cảnh báo vượt giờ hợp đồng thuộc Client Portal & CRM, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0381]",0,1
+CTX-0382,2026-06-06 12:03:00,SG-077,U05,PRJ-04,Kiểm tra lại đầu mục chống bàn giao trùng của Billing & Invoicing: đã thực hiện kiểm thử đa tab và đồng thời và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0382],0,1
+CTX-0383,2026-06-06 15:10:00,SG-077,U08,PRJ-02,"Buổi sáng làm chuẩn bị kịch bản demo cho chức năng mất kết nối mạng trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0383]",0,1
+CTX-0384,2026-06-06 18:02:00,SG-077,U15,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần khảo sát yêu cầu liên quan tới model analytic.line để kịp mốc bàn giao. [ref:CTX-0384],0,1
+CTX-0385,2026-06-06 21:08:00,SG-077,U09,PRJ-03,"Hoàn thành bước chuẩn bị kịch bản demo cho phần nộp lại sau sửa trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0385]",0,1
+CTX-0386,2026-06-08 08:35:00,SG-078,U17,PRJ-09,"Trao đổi nhanh với nhóm rồi tiếp tục đồng bộ dữ liệu thử nghiệm hạng mục quyền truy cập dự án khách (Client Portal & CRM), xử lý xong các điểm vướng chính. [ref:CTX-0386]",0,1
+CTX-0387,2026-06-08 11:39:00,SG-078,U02,PRJ-05,"Đang tập trung review pr đối với xử lý ca no-match thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0387]",0,1
+CTX-0388,2026-06-08 14:39:00,SG-078,U08,PRJ-06,Kiểm tra lại đầu mục cảnh báo mâu thuẫn nguồn của AI Description Generator (MF07): đã thực hiện đồng bộ dữ liệu thử nghiệm và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0388],0,0
+CTX-0389,2026-06-08 18:00:00,SG-078,U11,PRJ-01,"Buổi sáng làm review pr cho chức năng XML view trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0389]",0,1
+CTX-0390,2026-06-08 21:02:00,SG-078,U16,PRJ-06,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #39).",1,1
+CTX-0391,2026-06-10 08:34:00,SG-079,U17,PRJ-09,"Hoàn thành bước sửa lỗi phát sinh cho phần phân công nhân sự dự án trong phân hệ Client Portal & CRM, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0391]",0,1
+CTX-0392,2026-06-10 11:52:00,SG-079,U13,PRJ-06,"Trao đổi nhanh với nhóm rồi tiếp tục viết unit test hạng mục kiểm tra thông tin có nguồn (AI Description Generator (MF07)), xử lý xong các điểm vướng chính. [ref:CTX-0392]",0,1
+CTX-0393,2026-06-10 14:45:00,SG-079,U04,PRJ-05,"Đang tập trung kiểm thử đa tab và đồng thời đối với gắn Top 3 vào form nháp thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0393]",0,1
+CTX-0394,2026-06-10 17:39:00,SG-079,U15,PRJ-03,Kiểm tra lại đầu mục duyệt đồng thời của Approval Workflow: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0394],0,1
+CTX-0395,2026-06-10 20:30:00,SG-079,U03,PRJ-02,"Buổi sáng làm đóng gói bàn giao cho chức năng khóa chống trùng timer trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0395]",0,1
+CTX-0396,2026-06-12 08:40:00,SG-080,U18,PRJ-09,Cập nhật tiến độ Client Portal & CRM: đã xử lý phần chuẩn bị kịch bản demo liên quan tới phân công nhân sự dự án để kịp mốc bàn giao. [ref:CTX-0396],0,1
+CTX-0397,2026-06-12 11:56:00,SG-080,U08,PRJ-01,"Hoàn thành bước triển khai code cho phần API nhập tay trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0397]",0,0
+CTX-0398,2026-06-12 14:43:00,SG-080,U13,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục chốt tiêu chí nghiệm thu hạng mục thu thập dữ liệu MF06 (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0398]",0,1
+CTX-0399,2026-06-12 17:56:00,SG-080,U15,PRJ-06,"Đang tập trung chốt tiêu chí nghiệm thu đối với baseline tóm tắt thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0399]",0,0
+CTX-0400,2026-06-12 20:38:00,SG-080,U16,PRJ-04,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #40).,1,1
+CTX-0401,2026-06-14 08:41:00,SG-081,U19,PRJ-10,"Buổi sáng làm tích hợp giao diện cho chức năng nghiệm thu G4 trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0401]",0,1
+CTX-0402,2026-06-14 11:40:00,SG-081,U20,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần khảo sát yêu cầu liên quan tới nâng cấp module để kịp mốc bàn giao. [ref:CTX-0402],0,1
+CTX-0403,2026-06-14 15:00:00,SG-081,U03,PRJ-05,"Hoàn thành bước kiểm tra log vận hành cho phần xử lý ca no-match trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0403]",0,1
+CTX-0404,2026-06-14 17:36:00,SG-081,U01,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục đồng bộ dữ liệu thử nghiệm hạng mục gửi duyệt theo kỳ (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0404]",0,1
+CTX-0405,2026-06-14 21:08:00,SG-081,U12,PRJ-05,"Đang tập trung đóng gói bàn giao đối với chia split theo thời gian thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0405]",0,1
+CTX-0406,2026-06-16 09:09:00,SG-082,U22,PRJ-10,Kiểm tra lại đầu mục cài mới từ checkout sạch của DevOps & Release G4: đã thực hiện tích hợp giao diện và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0406],0,1
+CTX-0407,2026-06-16 11:38:00,SG-082,U03,PRJ-10,"Buổi sáng làm kiểm thử biên cho chức năng cài mới từ checkout sạch trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0407]",0,1
+CTX-0408,2026-06-16 15:09:00,SG-082,U11,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần chuẩn bị kịch bản demo liên quan tới chống job mồ côi để kịp mốc bàn giao. [ref:CTX-0408],0,1
+CTX-0409,2026-06-16 18:10:00,SG-082,U04,PRJ-04,"Hoàn thành bước xác minh tương thích odoo 19 cho phần đơn giá lịch sử trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0409]",0,1
+CTX-0410,2026-06-16 21:09:00,SG-082,U12,PRJ-02,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #41).,1,0
+CTX-0411,2026-06-18 09:15:00,SG-083,U19,PRJ-10,"Đang tập trung tái cấu trúc hàm xử lý đối với nâng cấp module thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0411]",0,1
+CTX-0412,2026-06-18 11:59:00,SG-083,U22,PRJ-10,Kiểm tra lại đầu mục kịch bản rollback của DevOps & Release G4: đã thực hiện viết unit test và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0412],0,1
+CTX-0413,2026-06-18 15:12:00,SG-083,U01,PRJ-01,"Buổi sáng làm viết unit test cho chức năng API nhập tay trong ERP Timesheet Core, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0413]",0,1
+CTX-0414,2026-06-18 17:46:00,SG-083,U15,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần viết unit test liên quan tới thu hồi quyền tức thời để kịp mốc bàn giao. [ref:CTX-0414],0,1
+CTX-0415,2026-06-18 21:14:00,SG-083,U05,PRJ-04,"Hoàn thành bước thiết kế kỹ thuật cho phần giữ nguyên hóa đơn gốc trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0415]",0,1
+CTX-0416,2026-06-20 08:54:00,SG-084,U22,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục review pr hạng mục tài liệu hướng dẫn chạy lại (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0416]",0,1
+CTX-0417,2026-06-20 12:07:00,SG-084,U08,PRJ-10,"Đang tập trung cập nhật tài liệu đối với kịch bản rollback thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0417]",0,1
+CTX-0418,2026-06-20 14:49:00,SG-084,U08,PRJ-01,Kiểm tra lại đầu mục migration DB của ERP Timesheet Core: đã thực hiện kiểm thử biên và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0418],0,1
+CTX-0419,2026-06-20 17:38:00,SG-084,U09,PRJ-06,"Buổi sáng làm sửa lỗi phát sinh cho chức năng baseline tóm tắt trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0419]",0,1
+CTX-0420,2026-06-20 20:48:00,SG-084,U19,PRJ-04,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #42).",1,1
+CTX-0421,2026-06-22 09:14:00,SG-085,U22,PRJ-10,"Hoàn thành bước cập nhật tài liệu cho phần cài mới từ checkout sạch trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0421]",0,1
+CTX-0422,2026-06-22 12:10:00,SG-085,U22,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục chốt tiêu chí nghiệm thu hạng mục kịch bản rollback (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0422]",0,1
+CTX-0423,2026-06-22 14:43:00,SG-085,U02,PRJ-03,"Đang tập trung khảo sát yêu cầu đối với phân quyền duyệt theo dự án thuộc Approval Workflow, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0423]",0,1
+CTX-0424,2026-06-22 17:40:00,SG-085,U14,PRJ-01,Kiểm tra lại đầu mục khóa kỳ của ERP Timesheet Core: đã thực hiện sửa lỗi phát sinh và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0424],0,1
+CTX-0425,2026-06-22 21:03:00,SG-085,U06,PRJ-03,"Buổi sáng làm đóng gói bàn giao cho chức năng khóa chỉnh sửa kỳ trong Approval Workflow, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0425]",0,1
+CTX-0426,2026-06-24 09:07:00,SG-086,U20,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần kiểm tra log vận hành liên quan tới cài mới từ checkout sạch để kịp mốc bàn giao. [ref:CTX-0426],0,1
+CTX-0427,2026-06-24 11:39:00,SG-086,U03,PRJ-10,"Hoàn thành bước kiểm tra log vận hành cho phần kịch bản rollback trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0427]",0,1
+CTX-0428,2026-06-24 14:36:00,SG-086,U07,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục chuẩn bị kịch bản demo hạng mục cơ chế chạy nền AI (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0428]",0,1
+CTX-0429,2026-06-24 17:41:00,SG-086,U03,PRJ-01,"Đang tập trung review pr đối với tài khoản demo thuộc ERP Timesheet Core, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0429]",0,0
+CTX-0430,2026-06-24 20:45:00,SG-086,U04,PRJ-01,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #43).,1,0
+CTX-0431,2026-06-26 09:14:00,SG-087,U19,PRJ-10,"Buổi sáng làm rà soát phân quyền cho chức năng tài liệu hướng dẫn chạy lại trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0431]",0,1
+CTX-0432,2026-06-26 11:58:00,SG-087,U02,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần tích hợp giao diện liên quan tới chuẩn bị dữ liệu demo để kịp mốc bàn giao. [ref:CTX-0432],0,1
+CTX-0433,2026-06-26 15:06:00,SG-087,U10,PRJ-06,"Hoàn thành bước đồng bộ dữ liệu thử nghiệm cho phần đánh giá G2 MF07 trong phân hệ AI Description Generator (MF07), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0433]",0,0
+CTX-0434,2026-06-26 18:11:00,SG-087,U11,PRJ-05,"Trao đổi nhanh với nhóm rồi tiếp tục cập nhật tài liệu hạng mục kiểm tra rò rỉ dữ liệu (AI Task Suggestion (MF06)), xử lý xong các điểm vướng chính. [ref:CTX-0434]",0,0
+CTX-0435,2026-06-26 20:41:00,SG-087,U01,PRJ-05,"Đang tập trung xử lý ca ngoại lệ đối với gán nhãn xếp hạng thuộc AI Task Suggestion (MF06), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0435]",0,1
+CTX-0436,2026-06-28 09:07:00,SG-088,U19,PRJ-10,Kiểm tra lại đầu mục đóng gói bản phát hành của DevOps & Release G4: đã thực hiện xác minh tương thích odoo 19 và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0436],0,1
+CTX-0437,2026-06-28 11:30:00,SG-088,U20,PRJ-10,"Buổi sáng làm triển khai code cho chức năng kiểm tra checksum trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0437]",0,1
+CTX-0438,2026-06-28 14:35:00,SG-088,U12,PRJ-06,Cập nhật tiến độ AI Description Generator (MF07): đã xử lý phần rà soát phân quyền liên quan tới gắn mô tả vào form Odoo để kịp mốc bàn giao. [ref:CTX-0438],0,1
+CTX-0439,2026-06-28 17:40:00,SG-088,U05,PRJ-05,"Hoàn thành bước kiểm thử biên cho phần chia split theo thời gian trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0439]",0,1
+CTX-0440,2026-06-28 20:38:00,SG-088,U19,PRJ-10,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #44).,1,1
+CTX-0441,2026-06-30 09:12:00,SG-089,U20,PRJ-10,"Đang tập trung rà soát phân quyền đối với cài mới từ checkout sạch thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0441]",0,1
+CTX-0442,2026-06-30 12:05:00,SG-089,U19,PRJ-10,Kiểm tra lại đầu mục kịch bản rollback của DevOps & Release G4: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0442],0,1
+CTX-0443,2026-06-30 14:54:00,SG-089,U06,PRJ-07,"Buổi sáng làm xử lý ca ngoại lệ cho chức năng rollback giao dịch trong Security & Multi-Company, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0443]",0,1
+CTX-0444,2026-06-30 17:43:00,SG-089,U11,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần sửa lỗi phát sinh liên quan tới XML view để kịp mốc bàn giao. [ref:CTX-0444],0,1
+CTX-0445,2026-06-30 21:08:00,SG-089,U13,PRJ-02,"Hoàn thành bước chốt tiêu chí nghiệm thu cho phần log timer trong phân hệ Timer & Tracking Module, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0445]",0,1
+CTX-0446,2026-07-02 08:34:00,SG-090,U19,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục chuẩn bị kịch bản demo hạng mục xác minh AI nội bộ offline (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0446]",0,1
+CTX-0447,2026-07-02 11:51:00,SG-090,U19,PRJ-10,"Đang tập trung đóng gói bàn giao đối với nghiệm thu G4 thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0447]",0,1
+CTX-0448,2026-07-02 14:54:00,SG-090,U06,PRJ-02,Kiểm tra lại đầu mục nút Start/Stop của Timer & Tracking Module: đã thực hiện chốt tiêu chí nghiệm thu và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0448],0,1
+CTX-0449,2026-07-02 18:03:00,SG-090,U08,PRJ-04,"Buổi sáng làm tích hợp giao diện cho chức năng đối soát sau xuất hóa đơn trong Billing & Invoicing, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0449]",0,0
+CTX-0450,2026-07-02 20:41:00,SG-090,U21,PRJ-06,"Đọc tài liệu tổng quan về quy trình quản trị dự án chung, chưa gắn với đầu việc cụ thể nào (ghi chú #45).",1,1
+CTX-0451,2026-07-04 09:15:00,SG-091,U19,PRJ-10,"Hoàn thành bước đóng gói bàn giao cho phần nâng cấp module trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0451]",0,1
+CTX-0452,2026-07-04 12:15:00,SG-091,U12,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục đóng gói bàn giao hạng mục nghiệm thu G4 (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0452]",0,1
+CTX-0453,2026-07-04 14:59:00,SG-091,U08,PRJ-06,"Đang tập trung cập nhật tài liệu đối với thang chấm mô tả thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0453]",0,1
+CTX-0454,2026-07-04 17:35:00,SG-091,U12,PRJ-04,Kiểm tra lại đầu mục lọc giờ đã duyệt của Billing & Invoicing: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0454],0,0
+CTX-0455,2026-07-04 20:35:00,SG-091,U03,PRJ-02,"Buổi sáng làm kiểm thử đa tab và đồng thời cho chức năng log timer trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0455]",0,1
+CTX-0456,2026-07-06 09:13:00,SG-092,U19,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần xử lý ca ngoại lệ liên quan tới đóng gói bản phát hành để kịp mốc bàn giao. [ref:CTX-0456],0,1
+CTX-0457,2026-07-06 11:42:00,SG-092,U01,PRJ-10,"Hoàn thành bước xử lý ca ngoại lệ cho phần nghiệm thu G4 trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0457]",0,1
+CTX-0458,2026-07-06 15:03:00,SG-092,U02,PRJ-07,"Trao đổi nhanh với nhóm rồi tiếp tục review pr hạng mục ngăn ghi đè phiên bản (Security & Multi-Company), xử lý xong các điểm vướng chính. [ref:CTX-0458]",0,1
+CTX-0459,2026-07-06 17:53:00,SG-092,U13,PRJ-02,"Đang tập trung kiểm tra log vận hành đối với timer qua nửa đêm thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0459]",0,1
+CTX-0460,2026-07-06 20:45:00,SG-092,U04,PRJ-09,Trao đổi ngoài lề về thiết kế slide giới thiệu nhóm cho buổi báo cáo cuối môn học (mục #46).,1,0
+CTX-0461,2026-07-08 08:55:00,SG-093,U22,PRJ-10,"Buổi sáng làm chốt tiêu chí nghiệm thu cho chức năng kịch bản rollback trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0461]",0,1
+CTX-0462,2026-07-08 11:52:00,SG-093,U22,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần thiết kế kỹ thuật liên quan tới cài mới từ checkout sạch để kịp mốc bàn giao. [ref:CTX-0462],0,1
+CTX-0463,2026-07-08 14:52:00,SG-093,U01,PRJ-01,"Hoàn thành bước kiểm thử đa tab và đồng thời cho phần form nhập giờ trong phân hệ ERP Timesheet Core, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0463]",0,1
+CTX-0464,2026-07-08 18:01:00,SG-093,U05,PRJ-01,"Trao đổi nhanh với nhóm rồi tiếp tục tích hợp giao diện hạng mục form nhập giờ (ERP Timesheet Core), xử lý xong các điểm vướng chính. [ref:CTX-0464]",0,1
+CTX-0465,2026-07-08 20:57:00,SG-093,U08,PRJ-02,"Đang tập trung kiểm tra log vận hành đối với cảnh báo quên dừng thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0465]",0,1
+CTX-0466,2026-07-10 08:57:00,SG-094,U22,PRJ-10,Kiểm tra lại đầu mục cài mới từ checkout sạch của DevOps & Release G4: đã thực hiện thiết kế kỹ thuật và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0466],0,1
+CTX-0467,2026-07-10 11:56:00,SG-094,U20,PRJ-10,"Buổi sáng làm xử lý ca ngoại lệ cho chức năng nghiệm thu G4 trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0467]",0,1
+CTX-0468,2026-07-10 15:01:00,SG-094,U13,PRJ-06,Cập nhật tiến độ AI Description Generator (MF07): đã xử lý phần kiểm thử biên liên quan tới cảnh báo mâu thuẫn nguồn để kịp mốc bàn giao. [ref:CTX-0468],0,1
+CTX-0469,2026-07-10 18:02:00,SG-094,U11,PRJ-04,"Hoàn thành bước tái cấu trúc hàm xử lý cho phần xử lý lỗi bàn giao trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0469]",0,1
+CTX-0470,2026-07-10 21:13:00,SG-094,U02,PRJ-04,Sắp xếp lại thư mục Google Drive cá nhân và dọn dẹp các file nháp cũ không còn dùng (lần #47).,1,0
+CTX-0471,2026-07-12 09:01:00,SG-095,U21,PRJ-10,"Đang tập trung thiết kế kỹ thuật đối với nâng cấp module thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0471]",0,1
+CTX-0472,2026-07-12 11:37:00,SG-095,U12,PRJ-10,Kiểm tra lại đầu mục xác minh AI nội bộ offline của DevOps & Release G4: đã thực hiện review pr và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0472],0,1
+CTX-0473,2026-07-12 15:14:00,SG-095,U05,PRJ-06,"Buổi sáng làm cập nhật tài liệu cho chức năng thang chấm mô tả trong AI Description Generator (MF07), buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0473]",0,1
+CTX-0474,2026-07-12 17:55:00,SG-095,U12,PRJ-01,Cập nhật tiến độ ERP Timesheet Core: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới quy tắc làm tròn để kịp mốc bàn giao. [ref:CTX-0474],0,1
+CTX-0475,2026-07-12 20:54:00,SG-095,U05,PRJ-05,"Hoàn thành bước tích hợp giao diện cho phần gán nhãn xếp hạng trong phân hệ AI Task Suggestion (MF06), đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0475]",0,0
+CTX-0476,2026-07-14 09:11:00,SG-096,U20,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm tra log vận hành hạng mục cài mới từ checkout sạch (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0476]",0,1
+CTX-0477,2026-07-14 11:32:00,SG-096,U04,PRJ-10,"Đang tập trung khảo sát yêu cầu đối với cài mới từ checkout sạch thuộc DevOps & Release G4, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0477]",0,1
+CTX-0478,2026-07-14 14:57:00,SG-096,U12,PRJ-02,Kiểm tra lại đầu mục cảnh báo quên dừng của Timer & Tracking Module: đã thực hiện kiểm thử đa tab và đồng thời và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0478],0,0
+CTX-0479,2026-07-14 18:05:00,SG-096,U05,PRJ-02,"Buổi sáng làm kiểm thử biên cho chức năng timer qua nửa đêm trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0479]",0,0
+CTX-0480,2026-07-14 21:11:00,SG-096,U07,PRJ-05,"Ghi chú ngắn chưa rõ nội dung công việc cụ thể, cần hỏi lại người nhập trước khi gán task (mã #48).",1,0
+CTX-0481,2026-07-16 09:07:00,SG-097,U19,PRJ-10,"Hoàn thành bước review pr cho phần tài liệu hướng dẫn chạy lại trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0481]",0,1
+CTX-0482,2026-07-16 12:00:00,SG-097,U07,PRJ-10,"Trao đổi nhanh với nhóm rồi tiếp tục tích hợp giao diện hạng mục nghiệm thu G4 (DevOps & Release G4), xử lý xong các điểm vướng chính. [ref:CTX-0482]",0,1
+CTX-0483,2026-07-16 14:46:00,SG-097,U09,PRJ-06,"Đang tập trung review pr đối với gắn mô tả vào form Odoo thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0483]",0,1
+CTX-0484,2026-07-16 18:03:00,SG-097,U02,PRJ-06,Kiểm tra lại đầu mục thang chấm mô tả của AI Description Generator (MF07): đã thực hiện rà soát phân quyền và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0484],0,1
+CTX-0485,2026-07-16 21:14:00,SG-097,U12,PRJ-02,"Buổi sáng làm chuẩn bị kịch bản demo cho chức năng liên kết dòng giờ trong Timer & Tracking Module, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0485]",0,1
+CTX-0486,2026-07-18 09:02:00,SG-098,U21,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần kiểm thử đa tab và đồng thời liên quan tới chuẩn bị dữ liệu demo để kịp mốc bàn giao. [ref:CTX-0486],0,1
+CTX-0487,2026-07-18 12:07:00,SG-098,U02,PRJ-10,"Hoàn thành bước kiểm thử đa tab và đồng thời cho phần tài liệu hướng dẫn chạy lại trong phân hệ DevOps & Release G4, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0487]",0,1
+CTX-0488,2026-07-18 14:44:00,SG-098,U13,PRJ-04,"Trao đổi nhanh với nhóm rồi tiếp tục kiểm thử biên hạng mục bán dịch vụ theo giờ (Billing & Invoicing), xử lý xong các điểm vướng chính. [ref:CTX-0488]",0,1
+CTX-0489,2026-07-18 18:10:00,SG-098,U10,PRJ-02,"Đang tập trung viết unit test đối với đồng bộ state reload thuộc Timer & Tracking Module, ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0489]",0,1
+CTX-0490,2026-07-18 21:04:00,SG-098,U01,PRJ-02,Họp giao ban đầu tuần nghe phổ biến lịch nghỉ lễ và phân công trực vệ sinh phòng lab (phiên #49).,1,0
+CTX-0491,2026-07-20 08:38:00,SG-099,U22,PRJ-10,"Buổi sáng làm sửa lỗi phát sinh cho chức năng chạy bộ test tích hợp trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0491]",0,1
+CTX-0492,2026-07-20 11:47:00,SG-099,U21,PRJ-10,Cập nhật tiến độ DevOps & Release G4: đã xử lý phần tối ưu hiệu năng liên quan tới kịch bản rollback để kịp mốc bàn giao. [ref:CTX-0492],0,1
+CTX-0493,2026-07-20 15:14:00,SG-099,U08,PRJ-04,"Hoàn thành bước triển khai code cho phần xử lý lỗi bàn giao trong phân hệ Billing & Invoicing, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0493]",0,0
+CTX-0494,2026-07-20 17:47:00,SG-099,U15,PRJ-03,"Trao đổi nhanh với nhóm rồi tiếp tục xác minh tương thích odoo 19 hạng mục tạo kỳ bảng giờ (Approval Workflow), xử lý xong các điểm vướng chính. [ref:CTX-0494]",0,1
+CTX-0495,2026-07-20 20:35:00,SG-099,U07,PRJ-06,"Đang tập trung chốt tiêu chí nghiệm thu đối với thu thập dữ liệu MF07 thuộc AI Description Generator (MF07), ghi nhận thêm log kiểm chứng cho cuối kỳ. [ref:CTX-0495]",0,1
+CTX-0496,2026-07-22 08:41:00,SG-100,U22,PRJ-10,Kiểm tra lại đầu mục tài liệu hướng dẫn chạy lại của DevOps & Release G4: đã thực hiện tối ưu hiệu năng và đối chiếu đúng tiêu chí đề ra. [ref:CTX-0496],0,1
+CTX-0497,2026-07-22 11:39:00,SG-100,U22,PRJ-10,"Buổi sáng làm kiểm thử đa tab và đồng thời cho chức năng cài mới từ checkout sạch trong DevOps & Release G4, buổi chiều rà soát lại các trường hợp biên. [ref:CTX-0497]",0,1
+CTX-0498,2026-07-22 14:30:00,SG-100,U03,PRJ-07,Cập nhật tiến độ Security & Multi-Company: đã xử lý phần chốt tiêu chí nghiệm thu liên quan tới kiểm tra hai công ty để kịp mốc bàn giao. [ref:CTX-0498],0,0
+CTX-0499,2026-07-22 17:38:00,SG-100,U02,PRJ-03,"Hoàn thành bước cập nhật tài liệu cho phần nộp lại sau sửa trong phân hệ Approval Workflow, đã cập nhật kết quả lên nhánh làm việc. [ref:CTX-0499]",0,1
+CTX-0500,2026-07-22 21:04:00,SG-100,U03,PRJ-06,Hỗ trợ cài lại bộ gõ tiếng Việt và nâng cấp trình duyệt trên máy cá nhân của thực tập sinh (ca #50).,1,0

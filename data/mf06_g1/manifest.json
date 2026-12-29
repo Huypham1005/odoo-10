@@ -1,0 +1,79 @@
+{
+  "task_id": "T12",
+  "module": "MF06",
+  "milestone": "G1",
+  "dataset_name": "mf06_task_ranking_g1",
+  "version": "G1-v1.0",
+  "owner": "TV4",
+  "created_at": "2026-12-29",
+  "source_and_license": "[Dữ liệu tổng hợp mô phỏng nghiệp vụ Odoo 19 theo phương án đã duyệt ở G0, dùng nội bộ đồ án.] Ghi rõ nguồn dữ liệu đã được Leader duyệt ở G0 (ví dụ: dữ liệu tổng hợp / trích xuất Odoo 19 thử nghiệm) và quyền sử dụng nội bộ đồ án.",
+  "reviewer": {
+    "name": "[Điền tên người kiểm tra, vd: TV1 - nhật hải}",
+    "status": "PENDING_REVIEW"
+  },
+  "counts": {
+    "contexts": 500,
+    "candidates": 2000,
+    "pairs": 5000,
+    "positive_pairs": 450,
+    "negative_pairs": 4550,
+    "hard_negative_pairs": 2050,
+    "easy_negative_pairs": 2500,
+    "hard_negative_ratio_of_negatives": 0.4505,
+    "hard_negative_ratio_of_all_pairs": 0.41,
+    "no_match_contexts_total": 50,
+    "no_match_by_split": {
+      "train": 30,
+      "val": 10,
+      "test": 10
+    },
+    "cold_start_contexts_total": 165,
+    "cold_start_by_split": {
+      "val": 82,
+      "test": 83
+    }
+  },
+  "split_strategy": {
+    "method": "chronological_and_source_group_disjoint",
+    "counts": {
+      "train": 300,
+      "val": 100,
+      "test": 100
+    },
+    "time_ranges": {
+      "train": {
+        "min": "2026-01-05 09:03:00",
+        "max": "2026-05-03 21:01:00"
+      },
+      "val": {
+        "min": "2026-05-05 08:37:00",
+        "max": "2026-06-12 20:38:00"
+      },
+      "test": {
+        "min": "2026-06-14 08:41:00",
+        "max": "2026-07-22 21:04:00"
+      }
+    },
+    "test_lock_policy": "Khóa tập test trong toàn bộ bước tinh chỉnh baseline/model ở T18-T19; chỉ mở để chấm cuối cùng theo chuẩn G2."
+  },
+  "files": {
+    "contexts.csv": {
+      "sha256": "bdd8757b5ee71f5c28b3611ee7c3b1add135db05420f3d450b4f6c1ad5860733"
+    },
+    "candidates.csv": {
+      "sha256": "ccdd504a1be5054682a289725a3398426cdb20c64098665a9e95e72e3be96997"
+    },
+    "pairs.csv": {
+      "sha256": "e9e7d41449145c65952c4ad249eeb080d128dbf54ecab15012ad45101e85728e"
+    },
+    "splits.csv": {
+      "sha256": "ed060069109e3e9c9b478e0c6059588e3dc06fe7cb5fe9b2062565b325143137"
+    }
+  },
+  "supporting_docs": [
+    "labeling_guide.md",
+    "checksums.sha256",
+    "check_dataset.py",
+    "validation_report.txt"
+  ]
+}

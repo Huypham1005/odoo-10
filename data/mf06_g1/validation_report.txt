@@ -1,0 +1,37 @@
+﻿========================================================================
+BÁO CÁO KIỂM TRA DỮ LIỆU T12 - MF06 (G1)
+========================================================================
+
+--- 1. KIỂM TRA ĐỊNH LƯỢNG SÀN T06 ---
+[PASS] Số ngữ cảnh (>= 500): 500
+[PASS] Số ứng viên (>= 2.000): 2000
+[PASS] Số cặp context-candidate (>= 5.000): 5000
+[PASS] Số ngữ cảnh test (>= 100): train=300, val=100, test=100
+[PASS] Tỷ lệ mẫu âm khó (>= 30%): 2050/4550 mẫu âm (45.1%) | 2050/5000 tổng cặp (41.0%)
+
+--- 2. KIỂM TRA TOÀN VẸN DỮ LIỆU ---
+[PASS] Khớp 1-1 contexts.csv và splits.csv: lệch=0
+[PASS] Khóa ngoại trong pairs.csv hợp lệ: lỗi tham chiếu=0
+[PASS] Không trùng cặp (context_id, task_id): trùng=0
+
+--- 3. KIỂM TRA SPLIT THEO THỜI GIAN, NHÓM NGUỒN & RÒ RỈ ---
+[PASS] Thứ tự thời gian train < val < test: train_max=2026-05-03 21:01:00 < val=[2026-05-05 08:37:00..2026-06-12 20:38:00] < test_min=2026-06-14 08:41:00
+[PASS] Không chồng lấn source_group giữa các tập: số nhóm trùng=0
+[PASS] Không rò rỉ note_text trùng nhau giữa các tập: số câu trùng=0
+
+--- 4. KIỂM TRA CA COLD-START ---
+[PASS] Tồn tại user/task cold-start ở tập val: unseen_users=3, unseen_pos_tasks=76
+[PASS] Tồn tại user/task cold-start ở tập test: unseen_users=4, unseen_pos_tasks=71
+
+--- 5. KIỂM TRA CA NO-MATCH ---
+[PASS] Có đầy đủ ca no-match trong train/val/test: train=30, val=10, test=10
+[PASS] Ca no-match không có cặp nhãn 1: vi phạm=0
+[PASS] Ca thường đều có ít nhất 1 cặp nhãn 1: vi phạm=0
+
+--- 6. KIỂM TRA CHECKSUM & MANIFEST ---
+[PASS] Tồn tại checksums.sha256 và manifest.json: OK
+[PASS] Toàn bộ SHA-256 checksum khớp file CSV: lệch=0
+[PASS] Thống kê trong manifest.json khớp dữ liệu thực tế: manifest=500/2000/5000
+
+========================================================================
+KẾT LUẬN: ĐẠT TOÀN BỘ TIÊU CHÍ NGHIỆM THU T12 (G1)
